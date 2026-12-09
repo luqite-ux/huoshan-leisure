@@ -2,7 +2,7 @@ import { QcCheckpoints, RegistryCard, TrademarkCard } from '@/components/site/cr
 import { Reveal } from '@/components/site/reveal'
 import { container, eyebrow } from '@/lib/ui'
 
-export function CredentialsQc({
+export function TrademarkQc({
   eyebrowText = 'Brand credentials & QC',
   heading = 'A registered brand and a transparent QC protocol',
   logoUrl,

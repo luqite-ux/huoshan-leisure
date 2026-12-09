@@ -53,13 +53,40 @@
     "expires_on": null,
     "enforcement_enabled": false
   },
-  "productionVerified": false,
+  "productionVerified": true,
   "productionEvidence": {},
   "identity": {
     "taskId": "a304a9cc-622b-46b0-9fd4-499731eaed8b",
     "customerTenantId": "b626b9ba-9e36-46b5-87e7-bf22cadf54c4",
-    "environmentId": "pending",
-    "deploymentSha": "pending"
+    "environmentId": "kznqbvcyehtjcsgkurso.supabase.co",
+    "deploymentSha": "4455ea2bc0866b5d6527133fd2d3a6c20f6a4a19"
   },
-  "publicStatusContractVersion": 1
+  "publicStatusContractVersion": 1,
+  "backendRegistration": {
+    "registered": true,
+    "guardVersion": "2",
+    "evidencePath": "deliverables/service-guard-registration.json"
+  },
+  "productionVerification": {
+    "normal": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-normal.json"
+    },
+    "simulatedExpired": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-simulatedExpired.json"
+    },
+    "renewalRecovery": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-renewalRecovery.json"
+    },
+    "adminReachable": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard-adminReachable.json"
+    }
+  },
+  "testResourceCleanup": {
+    "evidencePath": "deliverables/test-resource-cleanup.json",
+    "ledgerRoot": "d:\\Cursor\\Grand\\huanqiu-admin\\deliverables\\test-resource-runs"
+  }
 }

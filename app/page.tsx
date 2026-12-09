@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { CatalogGrid } from '@/components/home/catalog-grid'
 import { CasesBuyers } from '@/components/home/cases-buyers'
 import { CategoryBento } from '@/components/home/category-bento'
-import { CredentialsQc } from '@/components/home/credentials-qc'
+import { TrademarkQc } from '@/components/home/trademark-qc'
 import { FactoryChapters } from '@/components/home/factory-chapters'
 import { GroupedFaq } from '@/components/home/grouped-faq'
 import { HeroCarousel, type HeroSlide } from '@/components/home/hero-carousel'
@@ -177,7 +177,7 @@ export default async function HomePage() {
         heading={readSiteText(casMod, 'heading', 'en', 'Built for the lawn, the living room and the container')}
         buyers={buyerListRaw.length ? buyerListRaw : BUYERS}
       />
-      <CredentialsQc
+      <TrademarkQc
         eyebrowText={readSiteText(credMod, 'eyebrow', 'en', 'Brand credentials & QC')}
         heading={readSiteText(credMod, 'heading', 'en', 'A registered brand and a transparent QC protocol')}
         logoUrl={tenant.logoUrl}
