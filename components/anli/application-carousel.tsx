@@ -45,7 +45,7 @@ export function ApplicationCarousel({
             <ul ref={track} aria-label="Outdoor field deployment scenes" className="flex snap-x snap-mandatory gap-4 overflow-x-auto pb-2 [scrollbar-width:thin]">
               {OUTDOOR_VERIFIED.map((n) => (
                 <li key={n} className="w-[85%] shrink-0 snap-start sm:w-[60%]">
-                  <FieldImage n={n} />
+                  <FieldImage n={n} eager />
                 </li>
               ))}
             </ul>

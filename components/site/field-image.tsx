@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { FIELD_SCENES_DATA, OUTDOOR } from '@/lib/data'
 
-export function FieldImage({ n, className = '' }: { n: number; className?: string }) {
+export function FieldImage({ n, className = '', eager = false }: { n: number; className?: string; eager?: boolean }) {
   const [failed, setFailed] = useState(false)
   if (failed) return null
   const meta = FIELD_SCENES_DATA.find((x) => x.n === n)
@@ -19,7 +19,8 @@ export function FieldImage({ n, className = '' }: { n: number; className?: strin
         <img
           src={src}
           alt={altText}
-          loading="lazy"
+          loading={eager ? 'eager' : 'lazy'}
+          decoding={eager ? 'sync' : 'async'}
           onError={() => setFailed(true)}
           className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none"
         />

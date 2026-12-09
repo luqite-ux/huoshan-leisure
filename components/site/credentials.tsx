@@ -14,7 +14,7 @@ export function TrademarkCard({
     <div className="flex h-full flex-col rounded-xl border border-border bg-background p-6">
       <p className="font-mono text-xs font-semibold uppercase tracking-widest text-muted-foreground">Registered trademark</p>
       <div className="mt-4 flex flex-1 items-center justify-center rounded-lg border border-border bg-background p-6">
-        <img src={logoUrl} alt="Registered Huoshan HS flame trademark" className="h-40 w-auto object-contain" />
+        <img src={logoUrl} alt="Registered Huoshan HS flame trademark" loading="eager" decoding="sync" className="h-40 w-auto object-contain" />
       </div>
       <h3 className="mt-5 font-heading text-lg font-bold text-foreground">{title}</h3>
       <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{description}</p>

@@ -9,8 +9,11 @@ export function FaqHub({ faqs = FAQS }: { faqs?: FaqItem[] }) {
   const activeFaqs = faqs.length ? faqs : FAQS
   const topics = Array.from(new Set(activeFaqs.map((f) => f.topic)))
   const orderedTopics = topics.length ? topics : FAQ_TOPICS
-  const [topic, setTopic] = useState(orderedTopics[0])
-  const items = activeFaqs.filter((f) => f.topic === topic)
+  const [topic, setTopic] = useState<string>(orderedTopics[0])
+  const visibleGroups =
+    topic === '__all__'
+      ? orderedTopics.map((t) => ({ name: t, items: activeFaqs.filter((f) => f.topic === t) }))
+      : [{ name: topic, items: activeFaqs.filter((f) => f.topic === topic) }]
 
   return (
     <div className="grid gap-8 lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-12">
@@ -26,6 +29,7 @@ export function FaqHub({ faqs = FAQS }: { faqs?: FaqItem[] }) {
               <li key={t} className="shrink-0">
                 <button
                   type="button"
+                  data-faq-topic={t}
                   aria-pressed={active}
                   onClick={() => setTopic(t)}
                   className={cn(
@@ -41,19 +45,45 @@ export function FaqHub({ faqs = FAQS }: { faqs?: FaqItem[] }) {
               </li>
             )
           })}
+          <li className="shrink-0">
+            <button
+              type="button"
+              data-faq-topic="__all__"
+              aria-pressed={topic === '__all__'}
+              onClick={() => setTopic('__all__')}
+              className={cn(
+                'flex w-full items-center justify-between gap-3 rounded-md border px-3.5 py-2.5 text-left text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.98]',
+                topic === '__all__'
+                  ? 'border-primary bg-primary text-primary-foreground'
+                  : 'border-border bg-background text-foreground hover:bg-accent',
+              )}
+            >
+              <span>All Topics</span>
+              <span className={cn('font-mono text-xs tabular-nums', topic === '__all__' ? 'text-primary-foreground' : 'text-muted-foreground')}>{activeFaqs.length}</span>
+            </button>
+          </li>
         </ul>
       </div>
 
-      <div>
-        <h3 className="mb-2 font-heading text-xl font-bold text-foreground">{topic}</h3>
-        <Accordion key={topic} type="single" collapsible defaultValue="q-0" className="w-full">
-          {items.map((f, i) => (
-            <AccordionItem key={f.q} value={`q-${i}`}>
-              <AccordionTrigger className="text-left text-base font-semibold text-foreground">{f.q}</AccordionTrigger>
-              <AccordionContent className="text-base leading-relaxed text-muted-foreground">{f.a}</AccordionContent>
-            </AccordionItem>
-          ))}
-        </Accordion>
+      <div className="space-y-8">
+        {visibleGroups.map((group) => (
+          <div key={group.name}>
+            <h3 className="mb-2 font-heading text-xl font-bold text-foreground">{group.name}</h3>
+            <Accordion
+              key={`${topic}-${group.name}`}
+              type="multiple"
+              defaultValue={group.name === orderedTopics[0] ? ['q-0'] : []}
+              className="w-full"
+            >
+              {group.items.map((f, i) => (
+                <AccordionItem key={f.q} value={`q-${i}`}>
+                  <AccordionTrigger className="text-left text-base font-semibold text-foreground">{f.q}</AccordionTrigger>
+                  <AccordionContent className="text-base leading-relaxed text-muted-foreground">{f.a}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        ))}
       </div>
     </div>
   )

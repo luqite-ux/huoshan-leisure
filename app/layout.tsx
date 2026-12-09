@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter, JetBrains_Mono, Plus_Jakarta_Sans } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
+import { Analytics } from '@vercel/analytics/react'
 import { AnalyticsEventsListener } from '@/components/site/analytics-listener'
 import { SiteFooter } from '@/components/site/footer'
 import { SiteHeader } from '@/components/site/header'
@@ -170,7 +170,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         </QuoteProvider>
         <AnalyticsEventsListener />
         {analyticsSrc ? <script src={analyticsSrc} async /> : null}
-        {process.env.VERCEL === '1' && !isPreview && <Analytics />}
+        {process.env.VERCEL === '1' && !isPreview && <Analytics framework="next" />}
       </body>
     </html>
   )

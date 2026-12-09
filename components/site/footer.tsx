@@ -35,7 +35,7 @@ export function SiteFooter({
       <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-14 md:grid-cols-12 md:px-6">
         <div className="md:col-span-5">
           <Link href="/" className="inline-flex items-center gap-2.5">
-            <img src={logoUrl} alt={`${brandName} logo mark`} className="h-10 w-auto object-contain" />
+            <img src={logoUrl} alt={`${brandName} logo mark`} loading="eager" decoding="sync" className="h-10 w-auto object-contain" />
             <span className="font-heading text-lg font-extrabold">{brandName}</span>
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-background">

@@ -129,6 +129,8 @@ export function SiteHeader({
           <img
             src={logoUrl}
             alt={legalName}
+            loading="eager"
+            decoding="sync"
             className="h-9 w-auto object-contain"
           />
           <span className="font-heading text-lg font-extrabold tracking-tight text-foreground">{brandName}</span>

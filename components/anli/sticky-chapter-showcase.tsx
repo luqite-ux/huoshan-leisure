@@ -142,11 +142,11 @@ export function StickyChapterShowcase({
                       isCurrent ? 'border-foreground bg-accent' : 'border-border bg-background hover:bg-accent/50',
                     )}
                   >
-                    <span className="font-mono text-xs font-semibold tabular-nums text-primary">
+                    <span className="block font-mono text-xs font-semibold tabular-nums text-primary">
                       STAGE {String(i + 1).padStart(2, '0')}
                     </span>
-                    <h3 className="mt-1.5 font-heading text-xl font-bold text-foreground">{c.title}</h3>
-                    <p className="mt-2 text-base leading-relaxed text-muted-foreground">{c.text}</p>
+                    <span className="mt-1.5 block font-heading text-xl font-bold text-foreground">{c.title}</span>
+                    <span className="mt-2 block text-base leading-relaxed text-muted-foreground">{c.text}</span>
                   </button>
                 </li>
               )

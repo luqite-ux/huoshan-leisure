@@ -8,7 +8,7 @@ export const COMPANY = {
   address: '169 Huishi Road, Jishigang Town, Haishu District, Ningbo, Zhejiang, China',
   addressShort: '169 Huishi Road, Ningbo',
   phones: ['+86 13566303362', '13905744715'],
-  email: 'nb_hsgm@163.com',
+  email: 'info@huoshanpetsupplies.com',
 }
 
 export type CategoryId = 'dog-tunnels' | 'cat-tunnels' | 'pet-tents-beds-hammocks'

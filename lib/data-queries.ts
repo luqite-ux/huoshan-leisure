@@ -104,7 +104,7 @@ const DEFAULT_TENANT: PublicTenantConfig = {
   brandName: COMPANY.short,
   legalNameEn: COMPANY.name,
   legalNameZh: '',
-  domain: 'huoshan-leisure.vercel.app',
+  domain: 'huoshanpetsupplies.com',
   email: COMPANY.email,
   phones: [...COMPANY.phones],
   address: COMPANY.address,
