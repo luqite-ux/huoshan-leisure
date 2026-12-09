@@ -1,0 +1,30 @@
+[
+  {
+    "name": "galican-home",
+    "status": 200,
+    "final_url": "https://galican.com/",
+    "title": "Galican — Ingeniería para el agility desde Galicia",
+    "shot": "D:\\Cursor\\Grand\\dulizhan\\huoshan-leisure\\deliverables\\blueprint-evidence\\galican-home.png"
+  },
+  {
+    "name": "galican-products",
+    "status": 200,
+    "final_url": "https://galican.com/catalog/",
+    "title": "Catalog · Galican",
+    "shot": "D:\\Cursor\\Grand\\dulizhan\\huoshan-leisure\\deliverables\\blueprint-evidence\\galican-products.png"
+  },
+  {
+    "name": "nobby-products",
+    "status": 200,
+    "final_url": "https://www.nobby.de/en/cat/",
+    "title": "Cat | Nobby Pet Shop GmbH",
+    "shot": "D:\\Cursor\\Grand\\dulizhan\\huoshan-leisure\\deliverables\\blueprint-evidence\\nobby-products.png"
+  },
+  {
+    "name": "callieway-products",
+    "status": 200,
+    "final_url": "https://callieway.com/en/collections/agility-tunnel",
+    "title": "Buy Agility Tunnel for Dogs - Dog Tunnels 60cm & 80cm | Callieway",
+    "shot": "D:\\Cursor\\Grand\\dulizhan\\huoshan-leisure\\deliverables\\blueprint-evidence\\callieway-products.png"
+  }
+]

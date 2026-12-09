@@ -1,0 +1,39 @@
+{
+  "context": {
+    "projectId": "project-fb3efe89-26a4-452f-90af-551893de459f",
+    "runId": "run-73d36d47-26b8-4337-b16b-25fccbde2476",
+    "purpose": "build"
+  },
+  "scope": "current-run-only",
+  "otherRunIds": [],
+  "checkedAt": "2026-12-09T07:27:16.956Z",
+  "complete": false,
+  "issues": [
+    "QUERY_FAILED",
+    "ADOPTION_UNRECORDED",
+    "DELIVERY_UNRECORDED"
+  ],
+  "pending": 0,
+  "failedQueryCount": 1,
+  "queries": [
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\huoshan-leisure\\deliverables\\case-query-failed-b11a16df-bea8-4413-ad19-ecb112e3931e.json",
+      "requestId": "failed-b11a16df-bea8-4413-ad19-ecb112e3931e",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "5",
+        "query": "pet tunnel tent hammock textile",
+        "industry": "消费品与纺织"
+      },
+      "status": 0,
+      "decision": "missing",
+      "decisionSent": false,
+      "caseSlugs": [],
+      "reason": "",
+      "externalReferences": []
+    }
+  ],
+  "deliveries": [],
+  "note": "Current run only; other runs are not certified. Adoption is agent-reported, not Owner acceptance or proven design improvement."
+}

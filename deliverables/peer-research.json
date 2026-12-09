@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "customerIndustry": "Pet agility tunnels, foldable pet tents, lounge beds, and small-pet hammocks OEM/ODM manufacturing",
+  "products": [
+    "Dog Agility Chute & Full-Spring Tunnels (CW-GT-01-1, CW-GT-03-1, CW-GT-06-1)",
+    "Printed & Cationic Cat Play Tunnels & Donut Beds (CW-MT-00-01-1, CW-MT-01-07-1, CW-MT-04-01-2)",
+    "Pop-Up Mesh Cat Tents, Cozy Beds & Small-Pet Hammocks (CW-MZ-02-1, CW-XW-01-1, CW-XC-02-1)"
+  ],
+  "targetBuyers": [
+    "Overseas pet retail chains and e-commerce private-label brands",
+    "Canine agility training clubs, event organizers, and equipment distributors",
+    "Specialty cat lifestyle & small-animal accessory wholesalers"
+  ],
+  "peers": [
+    {
+      "name": "Norvent Dog Tunnels",
+      "url": "https://dogtunnels.net/",
+      "normalizedDomain": "dogtunnels.net",
+      "source": "web",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://dogtunnels.net/",
+          "observation": "Clear specialty dog tunnel manufacturing positioning & direct visual durability story.",
+          "checkedAt": "2026-12-09T06:54:35Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/dogtunnels-home.png",
+            "sha256": "2cffa6357587e65ae15f0e32423edd44e5dd65f300e8e9086a20931f68ed48e9"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://dogtunnels.net/",
+          "observation": "Single-row dropdown header catalog (Standard Tunnels, Saddle Bags, Cinch Straps, Repair Kit).",
+          "checkedAt": "2026-12-09T06:54:37Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/dogtunnels-home.png",
+            "sha256": "2cffa6357587e65ae15f0e32423edd44e5dd65f300e8e9086a20931f68ed48e9"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://dogtunnels.net/",
+          "observation": "Displays outdoor agility tunnel specs and turf pitch durability focus, though dark theme is replaced by our pure #FFFFFF ground.",
+          "checkedAt": "2026-12-09T06:54:40Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/dogtunnels-products.png",
+            "sha256": "b7ad4a6022314027a467bcda15dde34285da77cc396591b21c008749c9374bc1"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Canada",
+        "whyCompetitor": "Over 35-year North American dog agility tunnel manufacturer",
+        "sourceUrl": "https://dogtunnels.net/"
+      },
+      "homeSections": [
+        "Full-bleed dog agility hero",
+        "Material & spring-pitch engineering features",
+        "Outdoor competition club testimonials"
+      ],
+      "navigation": [
+        "Tunnels dropdown",
+        "Accessories",
+        "FAQ & Support",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Competition Agility Tunnels",
+        "Weighted Saddle Bags",
+        "Tunnel Cinch Straps"
+      ],
+      "adopt": [
+        "Leading with specialty tunnel diameter/length & weather-resistant fabric durability",
+        "Top dropdown separating tunnel types directly"
+      ],
+      "reject": [
+        "Heavy pure-black full-section background obscuring navigation legibility"
+      ],
+      "evidence": [
+        {
+          "url": "https://dogtunnels.net/",
+          "observation": "Live headless Playwright capture confirmed dedicated dog agility tunnel positioning and dropdown product taxonomy."
+        }
+      ]
+    },
+    {
+      "name": "Callieway Dog Agility Equipment",
+      "url": "https://callieway.com/en/collections/agility-tunnel",
+      "normalizedDomain": "callieway.com",
+      "source": "web",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://callieway.com/en",
+          "observation": "Displays athletic agility training imagery paired with prominent SHOP BY trigger & quick search access.",
+          "checkedAt": "2026-12-09T07:01:02Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/callieway-home.png",
+            "sha256": "779bb2f307a35058d33e46f73ea2c3130bda8a6454a93f5732d1735b4e41426f"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://callieway.com/en",
+          "observation": "Prominent top header search bar + vertical SHOP BY menu grouping tunnels and agility hardware cleanly.",
+          "checkedAt": "2026-12-09T07:01:03Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/callieway-home.png",
+            "sha256": "779bb2f307a35058d33e46f73ea2c3130bda8a6454a93f5732d1735b4e41426f"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://callieway.com/en/collections/agility-tunnel",
+          "observation": "Clear tunnel diameter sizing banner (60cm & 80cm) above crisp #FFFFFF square SKU grid.",
+          "checkedAt": "2026-12-09T07:01:05Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/callieway-products.png",
+            "sha256": "a2f914919bf7cf9fd0c21f47dddfd05426099547c9ba1308234e1e65dff507a5"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Austria / EU",
+        "whyCompetitor": "Major European competition dog agility tunnel & training equipment brand",
+        "sourceUrl": "https://callieway.com/en/collections/agility-tunnel"
+      },
+      "homeSections": [
+        "Campaign agility hero",
+        "Category quick-jump bar",
+        "Featured tunnel collections grid"
+      ],
+      "navigation": [
+        "SHOP BY category menu",
+        "Header catalog search bar",
+        "Direct agility tunnel filter links"
+      ],
+      "productTaxonomy": [
+        "Competition Tunnels 60cm/80cm",
+        "Tunnel Weight Bags",
+        "Agility Jumps & Weaves"
+      ],
+      "adopt": [
+        "Prominent top header search bar + SHOP BY category structure",
+        "Clean #FFFFFF product presentation with high-contrast action buttons"
+      ],
+      "reject": [
+        "Retail Euro pricing & consumer shipping promos"
+      ],
+      "evidence": [
+        {
+          "url": "https://callieway.com/en/collections/agility-tunnel",
+          "observation": "Live headless Playwright capture confirmed 60cm/80cm agility tunnel taxonomy and crisp white-ground grid."
+        }
+      ]
+    },
+    {
+      "name": "Nobby Pet Shop GmbH",
+      "url": "https://www.nobby.de/en/",
+      "normalizedDomain": "nobby.de",
+      "source": "web",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.nobby.de/en/",
+          "observation": "Crisp #FFFFFF surface displaying seasonal wholesale pet collections and clean brand trust blocks.",
+          "checkedAt": "2026-12-09T06:59:03Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/nobby-home.png",
+            "sha256": "d7dda8bcbd38eb4de3805d51cf17ae9850293f20f1505ce1b454086078b3cd57"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.nobby.de/en/",
+          "observation": "Horizontal species-based Mega Menu bar (Dog, Cat, Rodents/Small Pet, Bird) enabling instant buyer routing.",
+          "checkedAt": "2026-12-09T06:59:04Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/nobby-home.png",
+            "sha256": "d7dda8bcbd38eb4de3805d51cf17ae9850293f20f1505ce1b454086078b3cd57"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.nobby.de/en/cat/",
+          "observation": "Dedicated Cat & Dog category views pairing lifestyle visual with uniform white-ground studio product cards.",
+          "checkedAt": "2026-12-09T07:01:05Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/nobby-products.png",
+            "sha256": "1abd4f3815a16b6ceef9d8f60ab3392232fc8c54eee448cfe2fe3f4d7b69b2a4"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Germany",
+        "whyCompetitor": "Established German wholesale pet supplies manufacturer serving retail chains across Europe",
+        "sourceUrl": "https://www.nobby.de/en/"
+      },
+      "homeSections": [
+        "Clean white-ground editorial slider",
+        "Species category tiles (Dog/Cat/Small Pet)",
+        "Seasonal catalog showcase"
+      ],
+      "navigation": [
+        "Dog",
+        "Cat",
+        "Rodents",
+        "About Nobby",
+        "Dealer Search"
+      ],
+      "productTaxonomy": [
+        "Dog Play & Training",
+        "Cat Tunnels & Tents",
+        "Small Pet Beds & Hammocks"
+      ],
+      "adopt": [
+        "Species-based category grouping (Dog, Cat, Small Pet)",
+        "Clean white-background cutout cards with zero border noise"
+      ],
+      "reject": [
+        "Static Cookiebot bar obstructing bottom fold"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nobby.de/en/",
+          "observation": "Live headless Playwright capture confirmed multi-species wholesale navigation and studio cutout consistency."
+        }
+      ]
+    },
+    {
+      "name": "Galican Sport Agility",
+      "url": "https://galican.com/catalog/",
+      "normalizedDomain": "galican.com",
+      "source": "web",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://galican.com/",
+          "observation": "Manufacturer hero presenting agility training competition systems and distributor global network.",
+          "checkedAt": "2026-12-09T07:01:04Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/galican-home.png",
+            "sha256": "158fa1ac34b1808a6e8c88bd32ca8f00b02c1005bb6127113c7e2ff1e0bc9220"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://galican.com/",
+          "observation": "Top nav linking Catalog, Distributors, Journal/News, Support & Direct B2B Contact.",
+          "checkedAt": "2026-12-09T07:01:04Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/galican-home.png",
+            "sha256": "158fa1ac34b1808a6e8c88bd32ca8f00b02c1005bb6127113c7e2ff1e0bc9220"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://galican.com/catalog/",
+          "observation": "Left-rail parametric category filter with SKU counts (Tunnels, Contact zones, Jumps) and technical product cards.",
+          "checkedAt": "2026-12-09T07:01:05Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/galican-products.png",
+            "sha256": "94f203e165ce820b47edd4379eaf947bff1a5ba35e8dc8116592bcdacd9bf8c7"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Spain",
+        "whyCompetitor": "European agility competition hardware manufacturer with dedicated distributor network",
+        "sourceUrl": "https://galican.com/catalog/"
+      },
+      "homeSections": [
+        "Technical competition showcase hero",
+        "Category hardware grid",
+        "Global distributor & field competition gallery"
+      ],
+      "navigation": [
+        "Catalog",
+        "Distributors",
+        "News",
+        "About & Quality",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Competition Tunnels",
+        "Agility Obstacles",
+        "Club Accessories"
+      ],
+      "adopt": [
+        "Category count pills & left-rail catalog filtering on /products"
+      ],
+      "reject": [
+        "All-dark navy page surface and warranty badge prohibited by company baseline"
+      ],
+      "evidence": [
+        {
+          "url": "https://galican.com/catalog/",
+          "observation": "Live headless Playwright capture confirmed sidebar SKU count pills and clean technical product grid."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "guardVersion": "2",
+  "publicStatusPath": "/api/public/service-status/",
+  "defaults": {
+    "serviceExpiryDate": null,
+    "enforcementEnabled": false
+  },
+  "failOpenScenarios": [
+    "query_failed",
+    "timeout",
+    "missing_expiry",
+    "enforcement_disabled",
+    "guard_version_unregistered"
+  ],
+  "excludedPaths": [
+    "/admin",
+    "/admin/login",
+    "/api",
+    "/_next",
+    "/favicon.ico",
+    "static-assets"
+  ],
+  "guardFiles": [
+    "lib/service-status.ts"
+  ],
+  "integrationFiles": [
+    "middleware.ts"
+  ],
+  "dependencyFiles": [
+    "lib/admin-session.ts",
+    "lib/seo/host-guard.ts",
+    "lib/site-content/preview-protection.ts"
+  ],
+  "expiredPageFiles": [
+    "app/service-expired/page.tsx",
+    "components/site/service-expired-page.tsx"
+  ],
+  "expiredPage": "app/service-expired/page.tsx",
+  "publicRoutes": [
+    "/",
+    "/products",
+    "/products/dog-tunnel-chute-5m",
+    "/manufacturing",
+    "/cases",
+    "/quality",
+    "/faq",
+    "/about",
+    "/news",
+    "/contact"
+  ],
+  "safeDefaults": {
+    "expires_on": null,
+    "enforcement_enabled": false
+  },
+  "productionVerified": false,
+  "productionEvidence": {},
+  "identity": {
+    "taskId": "a304a9cc-622b-46b0-9fd4-499731eaed8b",
+    "customerTenantId": "b626b9ba-9e36-46b5-87e7-bf22cadf54c4",
+    "environmentId": "pending",
+    "deploymentSha": "pending"
+  },
+  "publicStatusContractVersion": 1
+}

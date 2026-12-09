@@ -1,0 +1,463 @@
+{
+  "mode": "r2",
+  "baseUrl": "http://127.0.0.1:52258",
+  "routes": {
+    "/products": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "OEM pet tunnels, tents, beds and hammocks",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-products-desktop.png",
+      "mobile_overflowX": false
+    },
+    "/products/dog-tunnel-chute-5m": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "Two-Tone Dog Agility Chute Tunnel 5m",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-products_dog-tunnel-chute-5m-desktop.png",
+      "mobile_overflowX": false
+    },
+    "/manufacturing": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "One plant, from fabric roll to packed carton",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-manufacturing-desktop.png",
+      "mobile_overflowX": false
+    },
+    "/cases": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "Field deployments and buyer verticals",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-cases-desktop.png",
+      "mobile_overflowX": false
+    },
+    "/quality": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "Credentials and a transparent QC process",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-quality-desktop.png"
+    },
+    "/faq": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "26 answers for procurement teams",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-faq-desktop.png",
+      "mobile_overflowX": false
+    },
+    "/about": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "Making pet play gear in Ningbo since 2006",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-about-desktop.png"
+    },
+    "/news": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "News",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-news-desktop.png"
+    },
+    "/contact": {
+      "desktop": {
+        "overflowX": false,
+        "brokenImgs": [],
+        "h1": "Talk to the factory directly",
+        "cjk": 0,
+        "badWords": []
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\route-contact-desktop.png",
+      "mobile_overflowX": false
+    }
+  },
+  "banners": [
+    {
+      "banner_id": "banner-1",
+      "viewport": "desktop",
+      "copy_bbox": {
+        "x": 0.0722,
+        "y": 1.2152,
+        "width": 0.4,
+        "height": 0.5029
+      },
+      "headingColor": "rgb(255, 255, 255)",
+      "imgComplete": true,
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\hero-slide-1-desktop.png",
+      "sha256": "b2d76f2ea532d883374003ba735249e6d093bb25b350e2c9533e1ad85f2d93d2"
+    },
+    {
+      "banner_id": "banner-2",
+      "viewport": "desktop",
+      "copy_bbox": {
+        "x": 0.0722,
+        "y": 1.2152,
+        "width": 0.4,
+        "height": 0.5029
+      },
+      "headingColor": "rgb(20, 35, 28)",
+      "imgComplete": true,
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\hero-slide-2-desktop.png",
+      "sha256": "0f09e1f0382adc0e58c0a9f943c240a4ba3fcbd8d592702602bfe253cf4fb396"
+    },
+    {
+      "banner_id": "banner-3",
+      "viewport": "desktop",
+      "copy_bbox": {
+        "x": 0.0722,
+        "y": 1.2152,
+        "width": 0.4,
+        "height": 0.5029
+      },
+      "headingColor": "rgb(255, 255, 255)",
+      "imgComplete": true,
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\hero-slide-3-desktop.png",
+      "sha256": "247929956cff7b9b8fc16bd52944244de490a58e7d8d41ef9a2fac0923c8f463"
+    },
+    {
+      "banner_id": "banner-1",
+      "viewport": "mobile_390",
+      "copy_bbox": {
+        "x": 0.041,
+        "y": 0.3802,
+        "width": 0.9179,
+        "height": 0.4948
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\hero-slide-1-mobile.png",
+      "sha256": "a6e43981a2416b214ca2a7af553061d87e573b9eb3c426f9a104a4ac0c705465"
+    },
+    {
+      "banner_id": "banner-2",
+      "viewport": "mobile_390",
+      "copy_bbox": {
+        "x": 0.041,
+        "y": 0.3802,
+        "width": 0.9179,
+        "height": 0.4948
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\hero-slide-2-mobile.png",
+      "sha256": "0c69b94a3c5125b73ff782a56e0474171fc34a3f26a3d1d85111fd96cee61b7a"
+    },
+    {
+      "banner_id": "banner-3",
+      "viewport": "mobile_390",
+      "copy_bbox": {
+        "x": 0.041,
+        "y": 0.3802,
+        "width": 0.9179,
+        "height": 0.4948
+      },
+      "screenshot": "d:\\Cursor\\Grand\\huanqiu-admin\\.codex-delivery\\customer-delivery-states\\huoshan-leisure\\visual-r2\\hero-slide-3-mobile.png",
+      "sha256": "786f9a570c2705f006679afe673aef4939c80d87ce49bb4cbbdde87adef2fa01"
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "domChecks": {
+    "home_desktop_1440": {
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "scrollHeight": 9423,
+      "headerHeight": 65,
+      "navWrap": false,
+      "h1Count": 1,
+      "bodyFontSize": "16px",
+      "inputs": [
+        {
+          "id": "site-search",
+          "fontSize": "14px"
+        },
+        {
+          "id": "finder-input",
+          "fontSize": "14px"
+        },
+        {
+          "id": "name",
+          "fontSize": "14px"
+        },
+        {
+          "id": "company",
+          "fontSize": "14px"
+        },
+        {
+          "id": "email",
+          "fontSize": "14px"
+        },
+        {
+          "id": "country",
+          "fontSize": "14px"
+        },
+        {
+          "id": "message",
+          "fontSize": "14px"
+        },
+        {
+          "id": "captcha",
+          "fontSize": "14px"
+        }
+      ],
+      "imgCount": 42,
+      "brokenImgs": [
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-2.webp",
+          "complete": false,
+          "nw": 1094,
+          "nh": 1200,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-3.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-1.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-4.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 1028,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-8.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-5.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 900,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-6.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 900,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-7.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 900,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image23.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 526,
+          "h": 395
+        }
+      ],
+      "zeroHeightImgs": [
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-1.webp",
+          "complete": true,
+          "nw": 1920,
+          "nh": 800,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-2.webp",
+          "complete": true,
+          "nw": 1920,
+          "nh": 800,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-2.webp",
+          "complete": false,
+          "nw": 1094,
+          "nh": 1200,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-3.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-1.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-4.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 1028,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-8.webp",
+          "complete": false,
+          "nw": 0,
+          "nh": 0,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-5.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 900,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-6.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 900,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "src": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-7.webp",
+          "complete": false,
+          "nw": 1200,
+          "nh": 900,
+          "w": 0,
+          "h": 0
+        }
+      ],
+      "cjkCount": 0,
+      "badWords": [],
+      "hiddenReveals": 20,
+      "footerCopyright": "OEM manufacturer of pet agility tunnels, foldable cat tunnels, pop-up mesh tents, sponge lounge beds and clip-on small-pet hammocks. Ningbo, China, since 2006."
+    },
+    "megaMenu": {
+      "opened": false,
+      "escapedClosed": true
+    },
+    "home_mobile_390": {
+      "overflowX": false,
+      "scrollWidth": 657,
+      "innerWidth": 657,
+      "scrollHeight": 18423,
+      "inputs": [
+        {
+          "id": "site-search",
+          "fontSize": "16px"
+        },
+        {
+          "id": "finder-input",
+          "fontSize": "16px"
+        },
+        {
+          "id": "name",
+          "fontSize": "16px"
+        },
+        {
+          "id": "company",
+          "fontSize": "16px"
+        },
+        {
+          "id": "email",
+          "fontSize": "16px"
+        },
+        {
+          "id": "country",
+          "fontSize": "16px"
+        },
+        {
+          "id": "message",
+          "fontSize": "16px"
+        },
+        {
+          "id": "captcha",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    "no_js_fail_safe": {
+      "/": {
+        "hiddenMainSections": 0,
+        "zeroOpacityBlocks": 0
+      },
+      "/products": {
+        "hiddenMainSections": 0,
+        "zeroOpacityBlocks": 0
+      },
+      "/manufacturing": {
+        "hiddenMainSections": 0,
+        "zeroOpacityBlocks": 0
+      },
+      "/contact": {
+        "hiddenMainSections": 0,
+        "zeroOpacityBlocks": 0
+      }
+    }
+  }
+}

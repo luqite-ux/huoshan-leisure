@@ -1,0 +1,24 @@
+{
+  "domain": "huoshan-leisure.vercel.app",
+  "adapterVersion": "1",
+  "capabilities": [
+    "preview",
+    "article_order",
+    "product_seo",
+    "redirects"
+  ],
+  "modules": [
+    "home.hero",
+    "home.navigation",
+    "home.kpi_strip",
+    "home.categories",
+    "home.catalog",
+    "home.why_us",
+    "home.factory",
+    "home.cases",
+    "home.credentials",
+    "home.faq",
+    "home.rfq_bridge",
+    "home.seo"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "cards hover counter scroll",
+      "at": "2026-12-09T06:55:07.366Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    },
+    {
+      "query": "card hover stagger",
+      "at": "2026-12-09T06:57:11.820Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": []
+    },
+    {
+      "query": "bento",
+      "at": "2026-12-09T06:57:17.410Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-why-us-bento"
+      ]
+    },
+    {
+      "query": "accordion",
+      "at": "2026-12-09T07:19:33.383Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-accordion-motion"
+      ]
+    },
+    {
+      "query": "scroll",
+      "at": "2026-12-09T07:19:33.553Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-scroll-motion",
+        "original-parallax-motion",
+        "original-header-motion"
+      ]
+    },
+    {
+      "query": "cards",
+      "at": "2026-12-09T07:20:34.451Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-cards-motion"
+      ]
+    },
+    {
+      "query": "hover",
+      "at": "2026-12-09T07:20:34.749Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-hover-motion",
+        "original-cta-motion"
+      ]
+    },
+    {
+      "query": "counter",
+      "at": "2026-12-09T07:20:34.990Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-counter-motion"
+      ]
+    },
+    {
+      "query": "cards",
+      "at": "2026-12-09T08:10:52.335Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-cards-motion"
+      ]
+    }
+  ],
+  "decision": "none",
+  "items": [],
+  "reason": "Native React 19 + Tailwind v4 SSR-safe interactive components (KpiFinder viewport counter, CategoryBento hover, CatalogGrid hover, WhyUsBento interactive bento selector, FactoryChapters sticky chapters, CasesBuyers interactive carousel, Reveal IntersectionObserver stagger) implement all planned motion behaviors cleanly with #FFFFFF surface purity, zero CJK defaults, and 100% No-JS fail-safe, whereas original-* catalog bundles inject client-only Shadow-DOM custom elements with Chinese defaults."
+}

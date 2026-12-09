@@ -1,0 +1,370 @@
+{
+  "bucket": "aiosshemei",
+  "publicBase": "https://pub-c7a22068052144a5805830c30d280128.r2.dev",
+  "files": {
+    "apple-touch-icon.png": {
+      "key": "site-assets/huoshan-leisure/assets/apple-touch-icon.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/apple-touch-icon.png",
+      "sha256": "835977c352d2e50856aabcec684755fa90bc7a78665651af9c73dc80e78dc00d",
+      "bytes": 18107,
+      "mime": "image/png"
+    },
+    "banner-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/banner-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-1.webp",
+      "sha256": "669311810809f2c867dae28e6f53a0c0ab25295c573b283d7d47cac334118c84",
+      "bytes": 212122,
+      "mime": "image/webp"
+    },
+    "banner-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/banner-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-2.webp",
+      "sha256": "bad4f67afc4990b28860b77b18a919709566a7d07f513413fb328e21adc4a909",
+      "bytes": 165366,
+      "mime": "image/webp"
+    },
+    "banner-3.webp": {
+      "key": "site-assets/huoshan-leisure/assets/banner-3.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-3.webp",
+      "sha256": "024a70d969e3a9c1d568914c4da4a9c380036c475d9940d2e995d17954c453ea",
+      "bytes": 183232,
+      "mime": "image/webp"
+    },
+    "company-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-1.webp",
+      "sha256": "37b57fb8a8fe32fb37f702b5ecdd18637135ca190d08b22f390f2d737fb2763a",
+      "bytes": 91604,
+      "mime": "image/webp"
+    },
+    "company-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-2.webp",
+      "sha256": "f3ca16992e8a53d873a70c005d1da4fe17fcc536aa3cf50ccbfa37066f6400d2",
+      "bytes": 77922,
+      "mime": "image/webp"
+    },
+    "company-3.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-3.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-3.webp",
+      "sha256": "a17e4af789dd124bc4a87a22883fbb547a6569b7e4c80fbaf009d0fb6686aa19",
+      "bytes": 102252,
+      "mime": "image/webp"
+    },
+    "company-4.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-4.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-4.webp",
+      "sha256": "0589f5557d8fa65bdbdf8992ca90948f5f613372cfadcb6335a90feb1f972b4a",
+      "bytes": 113032,
+      "mime": "image/webp"
+    },
+    "company-5.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-5.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-5.webp",
+      "sha256": "ca25eec95013623d2863c21f27bc729b198f318abe65d3da8f7d05f3853eefd0",
+      "bytes": 163632,
+      "mime": "image/webp"
+    },
+    "company-6.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-6.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-6.webp",
+      "sha256": "fb6436a792bcb16cc69ae32954b56d33eef0829313f495f0861da399a40c20d3",
+      "bytes": 149144,
+      "mime": "image/webp"
+    },
+    "company-7.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-7.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-7.webp",
+      "sha256": "27c412dc9c5edae9e17503c2205596af494a9f314d0d933d7e040d119432517d",
+      "bytes": 167078,
+      "mime": "image/webp"
+    },
+    "company-8.webp": {
+      "key": "site-assets/huoshan-leisure/assets/company-8.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-8.webp",
+      "sha256": "04961dbe63259be2776bd779a09e2e4cd458f3e9e714cb47a545e58bb7f22fd8",
+      "bytes": 171894,
+      "mime": "image/webp"
+    },
+    "favicon-512.png": {
+      "key": "site-assets/huoshan-leisure/assets/favicon-512.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/favicon-512.png",
+      "sha256": "bc18a4c2f015808e0acbdded66f4ea1bdba4891cce5f28d3fff92874813838be",
+      "bytes": 128042,
+      "mime": "image/png"
+    },
+    "favicon.ico": {
+      "key": "site-assets/huoshan-leisure/assets/favicon.ico",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/favicon.ico",
+      "sha256": "ca438a4dddbb8ac51b8844e02110a665d0333a9e4b596bc72999ea1c867e3a90",
+      "bytes": 4470,
+      "mime": "image/x-icon"
+    },
+    "logo-mark.png": {
+      "key": "site-assets/huoshan-leisure/assets/logo-mark.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/logo-mark.png",
+      "sha256": "9e67582a46007633a3bea315b88c6ec5894adbb947eca8e3d89ca197e5154ca0",
+      "bytes": 242049,
+      "mime": "image/png"
+    },
+    "logo-mark.webp": {
+      "key": "site-assets/huoshan-leisure/assets/logo-mark.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/logo-mark.webp",
+      "sha256": "e1911371f016103d5b71835e585e3a3ee854d92f2dfc9ceb86124c7af80fafbe",
+      "bytes": 158890,
+      "mime": "image/webp"
+    },
+    "outdoor-image11.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image11.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image11.webp",
+      "sha256": "14bb638ab4ccf1bb036d32aed6faac0b895f89ff91b4800c052a630a94d6c334",
+      "bytes": 127416,
+      "mime": "image/webp"
+    },
+    "outdoor-image12.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image12.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image12.webp",
+      "sha256": "f437220c6d2a6686e535c0b2ecd043ac8bbae1b466d30c2f0e5c446d7a0b2962",
+      "bytes": 63318,
+      "mime": "image/webp"
+    },
+    "outdoor-image13.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image13.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image13.webp",
+      "sha256": "c0a7aff1d0a44af19a4c3b9c6ab94db6cf83f0c3ec8290d6761521c41e8c9106",
+      "bytes": 144626,
+      "mime": "image/webp"
+    },
+    "outdoor-image14.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image14.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image14.webp",
+      "sha256": "579e97d4eca2778349025fc9cac2e7bba4c7e268369b68369e2dd8b05e3719ef",
+      "bytes": 130566,
+      "mime": "image/webp"
+    },
+    "outdoor-image15.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image15.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image15.webp",
+      "sha256": "f3ea67906c69dd2ff4f3403bcfe918bc90f3811bdc8a73b6552e720c04da2595",
+      "bytes": 77898,
+      "mime": "image/webp"
+    },
+    "outdoor-image16.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image16.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image16.webp",
+      "sha256": "12b13ba2b0bff23d7945d07e5199dbcfcdf7c17007378a4ecfb7568b82279330",
+      "bytes": 78492,
+      "mime": "image/webp"
+    },
+    "outdoor-image17.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image17.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image17.webp",
+      "sha256": "a29057af5414253a1e81256ccb9474b223836b3680e5a20c5e2c13040a1b331c",
+      "bytes": 173744,
+      "mime": "image/webp"
+    },
+    "outdoor-image18.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image18.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image18.webp",
+      "sha256": "bbf6c0094863016539221ee9c486cddbd4e62d3c971cda26304095396742f614",
+      "bytes": 24842,
+      "mime": "image/webp"
+    },
+    "outdoor-image19.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image19.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image19.webp",
+      "sha256": "5ba5894886cb94554bad30718d5ca78fc1d172e39cac903aa1049f3bafd5c2ff",
+      "bytes": 160272,
+      "mime": "image/webp"
+    },
+    "outdoor-image20.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image20.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image20.webp",
+      "sha256": "33fe6d112857d276dbc8b50d35f43bfd00581d55f0f38db0d3b145e8581b7b1d",
+      "bytes": 162240,
+      "mime": "image/webp"
+    },
+    "outdoor-image21.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image21.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image21.webp",
+      "sha256": "04b945e5113ac80e50a2d789ddae1b0986373226782828bf810a61c7318afda5",
+      "bytes": 153336,
+      "mime": "image/webp"
+    },
+    "outdoor-image22.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image22.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image22.webp",
+      "sha256": "2559824d735307f26883484ac788d0cef62d0b96c1316c859a27c4bc16ecb490",
+      "bytes": 179524,
+      "mime": "image/webp"
+    },
+    "outdoor-image23.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image23.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image23.webp",
+      "sha256": "3d6ec5cce7ce7b57d13d9efe16b7f3de2303c0a71bc8d9dd87a8fae3dba4c60f",
+      "bytes": 148716,
+      "mime": "image/webp"
+    },
+    "outdoor-image24.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image24.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image24.webp",
+      "sha256": "cf82faf1e9004b15bd3559f71b0225805c9639a3d0dfe3b8513a40cfc4d0fb19",
+      "bytes": 85084,
+      "mime": "image/webp"
+    },
+    "outdoor-image25.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image25.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image25.webp",
+      "sha256": "1d71412566df45bdcfda43ba955f3edf910a2470338a051d0c49dbd7f90730e2",
+      "bytes": 165026,
+      "mime": "image/webp"
+    },
+    "outdoor-image26.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image26.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image26.webp",
+      "sha256": "bba77005ac8f086886d7247035e8cf6f7aa673a76f1450d555e1c14523ee4652",
+      "bytes": 64130,
+      "mime": "image/webp"
+    },
+    "outdoor-image27.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image27.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image27.webp",
+      "sha256": "d7b57f5816d68dc21941759ab0bc299b7afae74d43504e775bab2ab933f8577b",
+      "bytes": 41640,
+      "mime": "image/webp"
+    },
+    "outdoor-image28.webp": {
+      "key": "site-assets/huoshan-leisure/assets/outdoor-image28.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image28.webp",
+      "sha256": "b96dc2d86f11e1a984c01520b71c31061aa6e1b9d7a5b029d4711413bdeca09b",
+      "bytes": 28380,
+      "mime": "image/webp"
+    },
+    "studio-cat-head-donut-tunnel-bed-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-cat-head-donut-tunnel-bed-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-cat-head-donut-tunnel-bed-1.webp",
+      "sha256": "9722c8d52cefe9a4494703c7e0b328347624e94dfd6c3dd9cd59d860dd8ff1c0",
+      "bytes": 125722,
+      "mime": "image/webp"
+    },
+    "studio-cat-head-donut-tunnel-bed-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-cat-head-donut-tunnel-bed-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-cat-head-donut-tunnel-bed-2.webp",
+      "sha256": "3a3eaa1cbb497f6f48d0ff8bc79514bc1a48d7b85fbbfc786dddb2a2b1a36fdc",
+      "bytes": 88426,
+      "mime": "image/webp"
+    },
+    "studio-dog-tunnel-chute-5m-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-dog-tunnel-chute-5m-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-dog-tunnel-chute-5m-1.webp",
+      "sha256": "a7d9471f8c8ddeb8a657369889e463dce61af29440db5ae1a3e839a93cc9afb5",
+      "bytes": 19772,
+      "mime": "image/webp"
+    },
+    "studio-dog-tunnel-chute-5m-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-dog-tunnel-chute-5m-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-dog-tunnel-chute-5m-2.webp",
+      "sha256": "0d43a49dc65e4cf1bcb15c08413444c17fae83304c962fc9fdbb970eff9b2cfb",
+      "bytes": 19806,
+      "mime": "image/webp"
+    },
+    "studio-multi-way-convertible-cat-tunnel-mat-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-multi-way-convertible-cat-tunnel-mat-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-multi-way-convertible-cat-tunnel-mat-1.webp",
+      "sha256": "ee4780d804ab95972a0a43a9012295eb03717d4a509e3a96f6c8cda42aeedfad",
+      "bytes": 42674,
+      "mime": "image/webp"
+    },
+    "studio-multi-way-convertible-cat-tunnel-mat-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-multi-way-convertible-cat-tunnel-mat-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-multi-way-convertible-cat-tunnel-mat-2.webp",
+      "sha256": "13c5a8363f7d4b2e07ae7ca84b8b6b44e6fd1d1565c57607f0bd4b14645c4503",
+      "bytes": 80296,
+      "mime": "image/webp"
+    },
+    "studio-multi-way-convertible-dog-tunnel-bed-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-multi-way-convertible-dog-tunnel-bed-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-multi-way-convertible-dog-tunnel-bed-1.webp",
+      "sha256": "a4b435551ea469d926e637c86bb7a30ae5051dbfdadfd831fbd9212e4d746999",
+      "bytes": 49058,
+      "mime": "image/webp"
+    },
+    "studio-multi-way-convertible-dog-tunnel-bed-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-multi-way-convertible-dog-tunnel-bed-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-multi-way-convertible-dog-tunnel-bed-2.webp",
+      "sha256": "41cc594f3e0f8bfc431431b0987e7f5cf22afa9c1fbce8288aa75f7950e94ffa",
+      "bytes": 33272,
+      "mime": "image/webp"
+    },
+    "studio-oxford-full-spring-dog-tunnel-5m-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-oxford-full-spring-dog-tunnel-5m-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-oxford-full-spring-dog-tunnel-5m-1.webp",
+      "sha256": "b7c5c9676c02aa21d945b335c870f1c488031c89fdb22228b589674797d08047",
+      "bytes": 22380,
+      "mime": "image/webp"
+    },
+    "studio-oxford-full-spring-dog-tunnel-5m-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-oxford-full-spring-dog-tunnel-5m-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-oxford-full-spring-dog-tunnel-5m-2.webp",
+      "sha256": "085c2a75aff4d5525ca0b7f79873b6d4bb36a768f7427e49fb383119c94aebd9",
+      "bytes": 28456,
+      "mime": "image/webp"
+    },
+    "studio-printed-polyester-cat-tent-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-printed-polyester-cat-tent-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-printed-polyester-cat-tent-1.webp",
+      "sha256": "b35218c1606d74a5372d946169426e3a1d17c1fbc3f97a63806d9a1acd14d0bc",
+      "bytes": 47036,
+      "mime": "image/webp"
+    },
+    "studio-printed-polyester-cat-tent-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-printed-polyester-cat-tent-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-printed-polyester-cat-tent-2.webp",
+      "sha256": "1c27ed472fb9eacb2da4c34735c3b47e83f1c924c8f04ab76807e5bebf057df0",
+      "bytes": 109828,
+      "mime": "image/webp"
+    },
+    "studio-printed-soccer-cat-tunnel-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-printed-soccer-cat-tunnel-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-printed-soccer-cat-tunnel-1.webp",
+      "sha256": "aae71c6d6b29eac29acb8420fb57ebaaeafb6fec0af733d5bf7dc85b3920ae7b",
+      "bytes": 94624,
+      "mime": "image/webp"
+    },
+    "studio-printed-soccer-cat-tunnel-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-printed-soccer-cat-tunnel-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-printed-soccer-cat-tunnel-2.webp",
+      "sha256": "1f21047d0cd7a285b3ee4fa3c7da4ff126723ff6a66c64c24680fe0a093721e6",
+      "bytes": 109258,
+      "mime": "image/webp"
+    },
+    "studio-strawberry-small-pet-hammock-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-strawberry-small-pet-hammock-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-strawberry-small-pet-hammock-1.webp",
+      "sha256": "e89641d4c5e96a19a7ef9b8a8145c4454d03b1a66c12de0e93bdd02a2e557115",
+      "bytes": 35344,
+      "mime": "image/webp"
+    },
+    "studio-strawberry-small-pet-hammock-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-strawberry-small-pet-hammock-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-strawberry-small-pet-hammock-2.webp",
+      "sha256": "032e405d8505971886bf8c187396e9288fe24e0f793088c4e0e3de64e5924d55",
+      "bytes": 84652,
+      "mime": "image/webp"
+    },
+    "studio-striped-pet-lounge-bed-1.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-striped-pet-lounge-bed-1.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-striped-pet-lounge-bed-1.webp",
+      "sha256": "99cd595614db35c1661c6042309c8ace7ace5d1750f1bed022e13eaeda25bb00",
+      "bytes": 56932,
+      "mime": "image/webp"
+    },
+    "studio-striped-pet-lounge-bed-2.webp": {
+      "key": "site-assets/huoshan-leisure/assets/studio-striped-pet-lounge-bed-2.webp",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-striped-pet-lounge-bed-2.webp",
+      "sha256": "6fdd840d0ff2b9b827f47d22f68dc96415bcc760abe8ee26b431546299de33da",
+      "bytes": 82414,
+      "mime": "image/webp"
+    }
+  }
+}

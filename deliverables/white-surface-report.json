@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "issue_id": "VIS-WHITE-SURFACE-NO-BLUE-BG",
+  "checked_at": "2026-12-09T07:55:21.804Z",
+  "repo_dir": "D:\\Cursor\\Grand\\dulizhan\\huoshan-leisure",
+  "scanned_files_count": 92,
+  "css_surface_vars": {
+    "--background": "#ffffff",
+    "--card": "#ffffff",
+    "--secondary": "#ffffff",
+    "--muted": "#ffffff"
+  },
+  "pass": true,
+  "violations": [],
+  "owner_exception": null
+}

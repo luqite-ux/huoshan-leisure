@@ -1,0 +1,20 @@
+{
+  "context": {
+    "projectId": "project-fb3efe89-26a4-452f-90af-551893de459f",
+    "runId": "run-73d36d47-26b8-4337-b16b-25fccbde2476",
+    "purpose": "build"
+  },
+  "localRequestId": "failed-b11a16df-bea8-4413-ad19-ecb112e3931e",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "5",
+    "query": "pet tunnel tent hammock textile",
+    "industry": "消费品与纺织"
+  },
+  "at": "2026-12-09T06:55:07.169Z",
+  "status": 0,
+  "response": {
+    "error": "NETWORK_UNAVAILABLE"
+  }
+}

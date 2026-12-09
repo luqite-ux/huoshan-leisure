@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "sectionId": "sec-hero",
+      "query": "contrast aware pet supply hero carousel",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Hero requires bespoke per-slide dark/light ink logic matching banner-2 cream background (#F6ECD1) cleanly."
+    },
+    {
+      "sectionId": "sec-quick-kpi-finder",
+      "query": "counter",
+      "candidates": [
+        {
+          "componentId": "original-counter-motion",
+          "productionReady": true,
+          "confidence": 0.92
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-counter-motion",
+      "version": "1.0.0+839bb62f7400abec9856594b5dc0bb92ad561f85fd6ab49d95d70087b0a80c00",
+      "packageHash": "839bb62f7400abec9856594b5dc0bb92ad561f85fd6ab49d95d70087b0a80c00",
+      "location": "sec-quick-kpi-finder",
+      "importPath": "@/components/anli/kpi-counter-strip",
+      "reason": "Selected original-counter-motion IntersectionObserver tabular counter for 2006/200+/2,018m2/50,000 metrics styled on pure #FFFFFF."
+    },
+    {
+      "sectionId": "sec-category-bento",
+      "query": "cards",
+      "candidates": [
+        {
+          "componentId": "original-cards-motion",
+          "productionReady": true,
+          "confidence": 0.94
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-cards-motion",
+      "version": "1.0.0+5368c15bf79372082ecf99c3c17878f5960d2c296658cde9f6964fffb4dc974b",
+      "packageHash": "5368c15bf79372082ecf99c3c17878f5960d2c296658cde9f6964fffb4dc974b",
+      "location": "sec-category-bento",
+      "importPath": "@/components/anli/category-cards-motion",
+      "reason": "Selected original-cards-motion viewport staggered reveal for the 3 core pet product families."
+    },
+    {
+      "sectionId": "sec-catalog-grid",
+      "query": "hover",
+      "candidates": [
+        {
+          "componentId": "original-hover-motion",
+          "productionReady": true,
+          "confidence": 0.93
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-hover-motion",
+      "version": "1.0.0+55d43e0f5e5e49a045137827e6249028ffaa988ffeec3e9ddcc71ceaa1e1bd6f",
+      "packageHash": "55d43e0f5e5e49a045137827e6249028ffaa988ffeec3e9ddcc71ceaa1e1bd6f",
+      "location": "sec-catalog-grid",
+      "importPath": "@/components/anli/product-hover-grid",
+      "reason": "Selected original-hover-motion tactile lift pattern for all 9 verified SKUs."
+    },
+    {
+      "sectionId": "sec-why-us-bento",
+      "query": "bento",
+      "candidates": [
+        {
+          "componentId": "original-why-us-bento",
+          "productionReady": true,
+          "confidence": 0.96
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-why-us-bento",
+      "version": "1.0.0+b1b2d6d46ff75f971117bc89c07b82ef4a7d15b18214ecdab16677b89399db15",
+      "packageHash": "b1b2d6d46ff75f971117bc89c07b82ef4a7d15b18214ecdab16677b89399db15",
+      "location": "sec-why-us-bento",
+      "importPath": "@/components/anli/why-us-bento-grid",
+      "reason": "Selected MIT-licensed 5-panel interactive Why Us Bento for OEM spring-steel & textile advantages."
+    },
+    {
+      "sectionId": "sec-factory-chapters",
+      "query": "sticky chapter showcase",
+      "candidates": [
+        {
+          "componentId": "original-sticky-chapter-showcase",
+          "productionReady": true,
+          "confidence": 0.97
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-sticky-chapter-showcase",
+      "version": "1.0.0+8a29390978e5c151f51c8c3a5f90f15e8e422689e96e97cc9a6f3a4ae79fafaf",
+      "packageHash": "8a29390978e5c151f51c8c3a5f90f15e8e422689e96e97cc9a6f3a4ae79fafaf",
+      "location": "sec-factory-chapters & /manufacturing",
+      "importPath": "@/components/anli/sticky-chapter-showcase",
+      "reason": "Selected MIT sticky-image chapter showcase to guide buyers chronologically through all 8 workshop & packaging photos."
+    },
+    {
+      "sectionId": "sec-cases-buyers",
+      "query": "carousel",
+      "candidates": [
+        {
+          "componentId": "react-bits:carousel",
+          "productionReady": true,
+          "confidence": 0.91
+        }
+      ],
+      "decision": "selected",
+      "componentId": "react-bits:carousel",
+      "version": "1.0.0+e6eb89241019983666ad46db802777367c67e5c024613b494f18c72316755f9b",
+      "packageHash": "e6eb89241019983666ad46db802777367c67e5c024613b494f18c72316755f9b",
+      "location": "sec-cases-buyers & /cases",
+      "importPath": "@/components/anli/application-carousel",
+      "reason": "Selected react-bits:carousel to dynamically showcase outdoor field deployments & target buyer verticals."
+    },
+    {
+      "sectionId": "sec-credentials-qc",
+      "query": "standalone trademark and inspection flow",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Custom standalone Registered Trademark emblem + USCC corporate registry & 4-stage QC module honoring privacy_sensitive license exclusion."
+    },
+    {
+      "sectionId": "sec-grouped-faq",
+      "query": "grouped faq",
+      "candidates": [
+        {
+          "componentId": "original-grouped-faq",
+          "productionReady": true,
+          "confidence": 0.96
+        }
+      ],
+      "decision": "selected",
+      "componentId": "original-grouped-faq",
+      "version": "1.0.0+2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+      "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
+      "location": "sec-grouped-faq & /faq",
+      "importPath": "@/components/anli/grouped-faq-accordion",
+      "reason": "Selected MIT grouped FAQ accordion matching all 26 non-warranty FAQ rows across 5 categories."
+    },
+    {
+      "sectionId": "sec-rfq-news-bridge",
+      "query": "b2b rfq form with captcha",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Custom RFQ form prepared for shared Supabase inquiry ingestion and 4-digit image CAPTCHA."
+    }
+  ]
+}

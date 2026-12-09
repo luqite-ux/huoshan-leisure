@@ -1,0 +1,130 @@
+{
+  "attachments": [
+    {
+      "name": "logo-mark.png",
+      "sha256": "9e67582a46007633a3bea315b88c6ec5894adbb947eca8e3d89ca197e5154ca0",
+      "bytes": 242049,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/logo-mark.png",
+      "httpStatus": 200
+    },
+    {
+      "name": "favicon-512.png",
+      "sha256": "bc18a4c2f015808e0acbdded66f4ea1bdba4891cce5f28d3fff92874813838be",
+      "bytes": 128042,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/favicon-512.png",
+      "httpStatus": 200
+    },
+    {
+      "name": "banner-1.webp",
+      "sha256": "669311810809f2c867dae28e6f53a0c0ab25295c573b283d7d47cac334118c84",
+      "bytes": 212122,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "banner-2.webp",
+      "sha256": "bad4f67afc4990b28860b77b18a919709566a7d07f513413fb328e21adc4a909",
+      "bytes": 165366,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-2.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "banner-3.webp",
+      "sha256": "024a70d969e3a9c1d568914c4da4a9c380036c475d9940d2e995d17954c453ea",
+      "bytes": 183232,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/banner-3.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-dog-tunnel-chute-5m-1.webp",
+      "sha256": "a7d9471f8c8ddeb8a657369889e463dce61af29440db5ae1a3e839a93cc9afb5",
+      "bytes": 19772,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-dog-tunnel-chute-5m-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-oxford-full-spring-dog-tunnel-5m-1.webp",
+      "sha256": "b7c5c9676c02aa21d945b335c870f1c488031c89fdb22228b589674797d08047",
+      "bytes": 22380,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-oxford-full-spring-dog-tunnel-5m-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-multi-way-convertible-dog-tunnel-bed-1.webp",
+      "sha256": "a4b435551ea469d926e637c86bb7a30ae5051dbfdadfd831fbd9212e4d746999",
+      "bytes": 49058,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-multi-way-convertible-dog-tunnel-bed-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-cat-head-donut-tunnel-bed-1.webp",
+      "sha256": "9722c8d52cefe9a4494703c7e0b328347624e94dfd6c3dd9cd59d860dd8ff1c0",
+      "bytes": 125722,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-cat-head-donut-tunnel-bed-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-printed-soccer-cat-tunnel-1.webp",
+      "sha256": "aae71c6d6b29eac29acb8420fb57ebaaeafb6fec0af733d5bf7dc85b3920ae7b",
+      "bytes": 94624,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-printed-soccer-cat-tunnel-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-multi-way-convertible-cat-tunnel-mat-2.webp",
+      "sha256": "13c5a8363f7d4b2e07ae7ca84b8b6b44e6fd1d1565c57607f0bd4b14645c4503",
+      "bytes": 80296,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-multi-way-convertible-cat-tunnel-mat-2.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-printed-polyester-cat-tent-1.webp",
+      "sha256": "b35218c1606d74a5372d946169426e3a1d17c1fbc3f97a63806d9a1acd14d0bc",
+      "bytes": 47036,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-printed-polyester-cat-tent-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-striped-pet-lounge-bed-1.webp",
+      "sha256": "99cd595614db35c1661c6042309c8ace7ace5d1750f1bed022e13eaeda25bb00",
+      "bytes": 56932,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-striped-pet-lounge-bed-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "studio-strawberry-small-pet-hammock-1.webp",
+      "sha256": "e89641d4c5e96a19a7ef9b8a8145c4454d03b1a66c12de0e93bdd02a2e557115",
+      "bytes": 35344,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/studio-strawberry-small-pet-hammock-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "company-1.webp",
+      "sha256": "37b57fb8a8fe32fb37f702b5ecdd18637135ca190d08b22f390f2d737fb2763a",
+      "bytes": 91604,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-1.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "company-4.webp",
+      "sha256": "0589f5557d8fa65bdbdf8992ca90948f5f613372cfadcb6335a90feb1f972b4a",
+      "bytes": 113032,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-4.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "company-6.webp",
+      "sha256": "fb6436a792bcb16cc69ae32954b56d33eef0829313f495f0861da399a40c20d3",
+      "bytes": 149144,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/company-6.webp",
+      "httpStatus": 200
+    },
+    {
+      "name": "outdoor-image15.webp",
+      "sha256": "f3ea67906c69dd2ff4f3403bcfe918bc90f3811bdc8a73b6552e720c04da2595",
+      "bytes": 77898,
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/huoshan-leisure/assets/outdoor-image15.webp",
+      "httpStatus": 200
+    }
+  ]
+}

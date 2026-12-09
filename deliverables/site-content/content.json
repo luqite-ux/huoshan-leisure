@@ -1,0 +1,880 @@
+{
+  "pages": {
+    "home": {
+      "order": [
+        "hero",
+        "navigation",
+        "kpi_strip",
+        "categories",
+        "catalog",
+        "why_us",
+        "factory",
+        "cases",
+        "credentials",
+        "faq",
+        "rfq_bridge",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Ningbo OEM Since 2006"
+            },
+            "title": {
+              "en": "OEM Pet Agility Tunnels & Foldable Play Tents Direct from Ningbo"
+            },
+            "body": {
+              "en": "Spring-steel tunnels, crinkle cat tunnels and pop-up tents built in our own plant, shipped to pet brands and distributors worldwide."
+            },
+            "cta_primary_label": {
+              "en": "Explore 9 Product Series"
+            },
+            "cta_primary_href": "/products",
+            "cta_secondary_label": {
+              "en": "Request Custom Sample"
+            },
+            "cta_secondary_href": "/contact",
+            "slide1_image": {
+              "assetId": "946ae4ab-b3fe-4897-b380-626a14eb12c7",
+              "alt": {
+                "en": "Dogs and cats playing around a foldable tunnel and pop-up tent on a sunlit lawn"
+              }
+            },
+            "slide2_eyebrow": {
+              "en": "200+ Configurable Specs"
+            },
+            "slide2_title": {
+              "en": "200+ Specifications & 7–10 Day Rapid OEM Prototyping"
+            },
+            "slide2_body": {
+              "en": "Custom size, fabric, color and print on tents, beds and tunnels, with refundable sample fees on bulk orders."
+            },
+            "slide2_image": {
+              "assetId": "a687c084-0038-4fd1-9404-ebc9b6d57bef",
+              "alt": {
+                "en": "Five pop-up pet tents on a grass island with a corgi and a cat resting inside"
+              }
+            },
+            "slide3_eyebrow": {
+              "en": "Container Fulfillment"
+            },
+            "slide3_title": {
+              "en": "Dependable Container Fulfilment with 20–45 Day Lead Times"
+            },
+            "slide3_body": {
+              "en": "Planned production, in-process QC and loading support from Ningbo port for full-container programs."
+            },
+            "slide3_image": {
+              "assetId": "e29eec67-3bd6-4804-b32f-2c52d84f47a0",
+              "alt": {
+                "en": "Pet shelters in front of a world map and a container port"
+              }
+            }
+          }
+        },
+        "navigation": {
+          "hidden": false,
+          "values": {
+            "nav_item": {
+              "en": "Home"
+            },
+            "items": [
+              {
+                "id": "nav-home",
+                "href": "/",
+                "label": {
+                  "en": "Home"
+                }
+              },
+              {
+                "id": "nav-products",
+                "href": "/products",
+                "label": {
+                  "en": "Products"
+                }
+              },
+              {
+                "id": "nav-factory",
+                "href": "/manufacturing",
+                "label": {
+                  "en": "Factory"
+                }
+              },
+              {
+                "id": "nav-cases",
+                "href": "/cases",
+                "label": {
+                  "en": "Cases"
+                }
+              },
+              {
+                "id": "nav-quality",
+                "href": "/quality",
+                "label": {
+                  "en": "Quality"
+                }
+              },
+              {
+                "id": "nav-faq",
+                "href": "/faq",
+                "label": {
+                  "en": "FAQ"
+                }
+              },
+              {
+                "id": "nav-about",
+                "href": "/about",
+                "label": {
+                  "en": "About"
+                }
+              },
+              {
+                "id": "nav-news",
+                "href": "/news",
+                "label": {
+                  "en": "News"
+                }
+              },
+              {
+                "id": "nav-contact",
+                "href": "/contact",
+                "label": {
+                  "en": "Contact"
+                }
+              }
+            ]
+          }
+        },
+        "kpi_strip": {
+          "hidden": false,
+          "values": {
+            "heading": {
+              "en": "Quick Finder"
+            },
+            "description": {
+              "en": "Search SKUs, materials or sizes"
+            }
+          }
+        },
+        "categories": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Product families"
+            },
+            "heading": {
+              "en": "Three core families, one Ningbo plant"
+            }
+          }
+        },
+        "catalog": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Studio catalog"
+            },
+            "heading": {
+              "en": "All 9 SKUs, ready for OEM"
+            }
+          }
+        },
+        "why_us": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Why Huoshan Leisure"
+            },
+            "heading": {
+              "en": "Engineered where it is made"
+            },
+            "items": [
+              {
+                "id": "why-1",
+                "title": {
+                  "en": "High-Manganese Spring Steel Framing"
+                },
+                "text": {
+                  "en": "Tunnel rings and tent frames use spring steel that twists flat for compact transport and springs back to shape on setup."
+                }
+              },
+              {
+                "id": "why-2",
+                "title": {
+                  "en": "Tear-Resistant Oxford & Cationic Fabrics"
+                },
+                "text": {
+                  "en": "Outdoor agility tunnels use dense Oxford and cationic weaves chosen for abrasion resistance on grass and turf."
+                }
+              },
+              {
+                "id": "why-3",
+                "title": {
+                  "en": "Built-In Crinkle & Plush Sensory Engineering"
+                },
+                "text": {
+                  "en": "Crinkle film liners and plush mats are sewn directly at our factory so cat gear arrives ready for indoor play and rest."
+                }
+              },
+              {
+                "id": "why-4",
+                "title": {
+                  "en": "Custom Printing & Flexible Trial MOQ"
+                },
+                "text": {
+                  "en": "Full-color custom artwork and custom colorways start from 1,000 to 2,000 pcs, with smaller trials reviewed case by case."
+                }
+              },
+              {
+                "id": "why-5",
+                "title": {
+                  "en": "Direct Ningbo Factory Execution"
+                },
+                "text": {
+                  "en": "Cutting, high-speed sewing, sorting and export carton packing happen under one 2,018 m² Ningbo roof."
+                }
+              }
+            ]
+          }
+        },
+        "factory": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Workshop walkthrough"
+            },
+            "heading": {
+              "en": "From fabric roll to packed carton"
+            },
+            "lead_photo": {
+              "assetId": "f5d3eed4-ea3f-4d6e-b5af-09eab0df5733",
+              "alt": {
+                "en": "High-speed industrial sewing workshop floor at Ningbo plant"
+              }
+            }
+          }
+        },
+        "cases": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Field deployments"
+            },
+            "heading": {
+              "en": "Built for the lawn, the living room and the container"
+            },
+            "buyers": [
+              {
+                "id": "buyer-1",
+                "title": {
+                  "en": "Outdoor Dog Agility Clubs"
+                },
+                "text": {
+                  "en": "5m tunnels and chutes with full-spring framing for repeated club setup on turf and grass."
+                }
+              },
+              {
+                "id": "buyer-2",
+                "title": {
+                  "en": "Home Multi-Cat Play & Enrichment"
+                },
+                "text": {
+                  "en": "Crinkle tunnels, donut beds and convertible mats sized for apartments and multi-cat households."
+                }
+              },
+              {
+                "id": "buyer-3",
+                "title": {
+                  "en": "Travel & Cage Small-Pet Brands"
+                },
+                "text": {
+                  "en": "Clip-on hammocks, compact beds and hideout pods that fold small and ship flat."
+                }
+              },
+              {
+                "id": "buyer-4",
+                "title": {
+                  "en": "Wholesale Pet Supply Chains & Importers"
+                },
+                "text": {
+                  "en": "Container-based programs with private-label printing, carton specification and test reports on request."
+                }
+              }
+            ]
+          }
+        },
+        "credentials": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Brand credentials & QC"
+            },
+            "heading": {
+              "en": "A registered brand and a transparent QC protocol"
+            },
+            "trademark_title": {
+              "en": "Huoshan HS Mark"
+            },
+            "trademark_note": {
+              "en": "The flame-and-mountain HS mark identifies products made at our Ningbo plant and is available for private-label co-branding on request."
+            },
+            "uscc": "913302037867984471",
+            "founded": "2006-06-06"
+          }
+        },
+        "faq": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Procurement FAQ"
+            },
+            "heading": {
+              "en": "Answers for buyers, grouped by topic"
+            },
+            "items": [
+              {
+                "id": "faq-1",
+                "topic": {
+                  "en": "Product & Specifications"
+                },
+                "question": {
+                  "en": "Which product families do you manufacture?"
+                },
+                "answer": {
+                  "en": "We manufacture pet agility tunnels for dogs, foldable cat tunnels, pop-up mesh tents, sponge lounge beds and clip-on small-pet hammocks. All of them are produced in our own Ningbo plant."
+                }
+              },
+              {
+                "id": "faq-2",
+                "topic": {
+                  "en": "Product & Specifications"
+                },
+                "question": {
+                  "en": "How many models and specifications can you supply?"
+                },
+                "answer": {
+                  "en": "The factory runs 200+ configurable specifications. This catalog presents nine core SKUs across three families; additional sizes, fabrics and structures are available on request."
+                }
+              },
+              {
+                "id": "faq-3",
+                "topic": {
+                  "en": "Product & Specifications"
+                },
+                "question": {
+                  "en": "What frame materials do you use?"
+                },
+                "answer": {
+                  "en": "Tunnels and pop-up frames use spring steel. Heavy-duty dog tunnels use a full-length high-manganese spring steel frame. Exact frame specifications appear on each product spec sheet."
+                }
+              },
+              {
+                "id": "faq-4",
+                "topic": {
+                  "en": "Product & Specifications"
+                },
+                "question": {
+                  "en": "Which fabrics are available?"
+                },
+                "answer": {
+                  "en": "We work with Oxford and cationic fabrics for outdoor tunnels, twill for tents and hammocks, crinkle liners for cat tunnels, and plush linings for beds and mats."
+                }
+              },
+              {
+                "id": "faq-5",
+                "topic": {
+                  "en": "Product & Specifications"
+                },
+                "question": {
+                  "en": "Do the tunnels fold flat for shipping?"
+                },
+                "answer": {
+                  "en": "Yes. Spring-frame tunnels twist and fold flat into a compact carry bag, which keeps carton volume low for container loading."
+                }
+              },
+              {
+                "id": "faq-6",
+                "topic": {
+                  "en": "Product & Specifications"
+                },
+                "question": {
+                  "en": "Where can I find dimensions and weights?"
+                },
+                "answer": {
+                  "en": "Each product page includes a printable specification table with open and folded dimensions, net weight, MOQ and materials. Additional data is available through an inquiry."
+                }
+              },
+              {
+                "id": "faq-7",
+                "topic": {
+                  "en": "MOQ & Pricing"
+                },
+                "question": {
+                  "en": "What is your minimum order quantity?"
+                },
+                "answer": {
+                  "en": "MOQ is 1000 pcs per SKU for dog tunnels and the cat-ear donut tunnel bed, and 2000 pcs per SKU for most cat tunnels, tents, beds and hammocks. The MOQ is shown on every product card."
+                }
+              },
+              {
+                "id": "faq-8",
+                "topic": {
+                  "en": "MOQ & Pricing"
+                },
+                "question": {
+                  "en": "Can I mix several SKUs in one order?"
+                },
+                "answer": {
+                  "en": "Mixed container programs can be discussed. Tell us the SKUs and quantities in your inquiry and we will confirm how MOQs apply."
+                }
+              },
+              {
+                "id": "faq-9",
+                "topic": {
+                  "en": "MOQ & Pricing"
+                },
+                "question": {
+                  "en": "How is pricing quoted?"
+                },
+                "answer": {
+                  "en": "Pricing depends on SKU, quantity, fabric, print and packaging. Add your SKUs to the Quote Tray and send an inquiry; we will prepare a quotation based on your specification."
+                }
+              },
+              {
+                "id": "faq-10",
+                "topic": {
+                  "en": "MOQ & Pricing"
+                },
+                "question": {
+                  "en": "Is a lower trial MOQ possible for custom printing?"
+                },
+                "answer": {
+                  "en": "Custom print programs start from the listed MOQ. If you need a smaller first trial, share your artwork and quantity and we will review it case by case."
+                }
+              },
+              {
+                "id": "faq-11",
+                "topic": {
+                  "en": "MOQ & Pricing"
+                },
+                "question": {
+                  "en": "Which trade terms can you quote?"
+                },
+                "answer": {
+                  "en": "We can prepare quotations for the trade term and destination port you prefer. Include them in your inquiry."
+                }
+              },
+              {
+                "id": "faq-12",
+                "topic": {
+                  "en": "Samples & Prototyping"
+                },
+                "question": {
+                  "en": "How long do samples take?"
+                },
+                "answer": {
+                  "en": "Samples and prototypes are typically ready in 7–10 days after the specification is confirmed."
+                }
+              },
+              {
+                "id": "faq-13",
+                "topic": {
+                  "en": "Samples & Prototyping"
+                },
+                "question": {
+                  "en": "Is the sample fee refundable?"
+                },
+                "answer": {
+                  "en": "Yes. The sample fee is refunded once a bulk production order is settled."
+                }
+              },
+              {
+                "id": "faq-14",
+                "topic": {
+                  "en": "Samples & Prototyping"
+                },
+                "question": {
+                  "en": "Can you develop a sample from my drawing or reference?"
+                },
+                "answer": {
+                  "en": "Yes. We customize size, material, color and craft process from a drawing, reference photo or existing sample."
+                }
+              },
+              {
+                "id": "faq-15",
+                "topic": {
+                  "en": "Samples & Prototyping"
+                },
+                "question": {
+                  "en": "Do you support OEM and ODM projects?"
+                },
+                "answer": {
+                  "en": "Both are supported. Supply your own artwork and branding, or adapt one of our existing tunnel or tent structures."
+                }
+              },
+              {
+                "id": "faq-16",
+                "topic": {
+                  "en": "Samples & Prototyping"
+                },
+                "question": {
+                  "en": "What should I send to start a custom sample?"
+                },
+                "answer": {
+                  "en": "Send artwork or reference photos, target dimensions, preferred fabric and color, and your expected order quantity."
+                }
+              },
+              {
+                "id": "faq-17",
+                "topic": {
+                  "en": "Production & Lead Time"
+                },
+                "question": {
+                  "en": "What is the typical production lead time?"
+                },
+                "answer": {
+                  "en": "General turnaround is around 20 days; standard orders take 30–45 days depending on quantity, print and packaging."
+                }
+              },
+              {
+                "id": "faq-18",
+                "topic": {
+                  "en": "Production & Lead Time"
+                },
+                "question": {
+                  "en": "How long does container fulfillment take?"
+                },
+                "answer": {
+                  "en": "Container programs run on 20–45 day lead times, confirmed when order specifications are finalized."
+                }
+              },
+              {
+                "id": "faq-19",
+                "topic": {
+                  "en": "Production & Lead Time"
+                },
+                "question": {
+                  "en": "What is your monthly output?"
+                },
+                "answer": {
+                  "en": "The plant produces about 50,000 pcs per month across cutting, high-speed sewing, sorting and packing."
+                }
+              },
+              {
+                "id": "faq-20",
+                "topic": {
+                  "en": "Production & Lead Time"
+                },
+                "question": {
+                  "en": "Can you print private-label packaging?"
+                },
+                "answer": {
+                  "en": "Yes. Carton marks, hang tags and retail packaging can be produced to your brand artwork."
+                }
+              },
+              {
+                "id": "faq-21",
+                "topic": {
+                  "en": "Production & Lead Time"
+                },
+                "question": {
+                  "en": "Where is the factory located?"
+                },
+                "answer": {
+                  "en": "169 Huishi Road, Jishigang Town, Haishu District, Ningbo, Zhejiang, China, close to Ningbo port."
+                }
+              },
+              {
+                "id": "faq-22",
+                "topic": {
+                  "en": "Quality & Inspection"
+                },
+                "question": {
+                  "en": "How do you control quality during production?"
+                },
+                "answer": {
+                  "en": "In-process QC checks are performed at cutting, sewing and finishing stations before cartons are packed."
+                }
+              },
+              {
+                "id": "faq-23",
+                "topic": {
+                  "en": "Quality & Inspection"
+                },
+                "question": {
+                  "en": "Do you accept third-party inspection?"
+                },
+                "answer": {
+                  "en": "Yes. Third-party pre-shipment inspections are welcome at our facility, with lots staged for sampling."
+                }
+              },
+              {
+                "id": "faq-24",
+                "topic": {
+                  "en": "Quality & Inspection"
+                },
+                "question": {
+                  "en": "Can I request test reports?"
+                },
+                "answer": {
+                  "en": "Pre-shipment inspection and testing reports are available on request. Mention which tests your destination market requires."
+                }
+              },
+              {
+                "id": "faq-25",
+                "topic": {
+                  "en": "Quality & Inspection"
+                },
+                "question": {
+                  "en": "What happens if an issue is found after delivery?"
+                },
+                "answer": {
+                  "en": "We work collaboratively on verified quality issues: review batch photos and order details together to agree on a prompt next step."
+                }
+              },
+              {
+                "id": "faq-26",
+                "topic": {
+                  "en": "Quality & Inspection"
+                },
+                "question": {
+                  "en": "Can I visit the factory?"
+                },
+                "answer": {
+                  "en": "Plant visits are welcome by appointment. Contact us with your schedule to arrange a walkthrough."
+                }
+              }
+            ]
+          }
+        },
+        "rfq_bridge": {
+          "hidden": false,
+          "values": {
+            "eyebrow": {
+              "en": "Request for quotation"
+            },
+            "heading": {
+              "en": "Send your specification to the factory"
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "OEM Pet Agility Tunnels & Play Tents | Huoshan Leisure"
+            },
+            "description": {
+              "en": "Direct Ningbo OEM factory for spring-steel pet agility tunnels, crinkle cat tunnels, pop-up tents, sponge beds and clip-on hammocks since 2006."
+            }
+          }
+        }
+      }
+    },
+    "products": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "OEM Pet Tunnels, Play Tents & Beds Catalog"
+            },
+            "description": {
+              "en": "Filter 9 OEM pet agility tunnels, cat tunnels, pop-up tents, sponge beds and clip-on hammocks by family, material and MOQ."
+            }
+          }
+        }
+      }
+    },
+    "manufacturing": {
+      "order": [
+        "hero",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "One plant, from fabric roll to packed carton"
+            },
+            "description": {
+              "en": "Sales coordination, material cutting, high-speed sewing, batch sorting and export packing run under one roof at 169 Huishi Road in Ningbo."
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Factory & Manufacturing Capabilities"
+            },
+            "description": {
+              "en": "Tour our 2,018 m² Ningbo plant: commercial desk, cutting tables, spring-steel framing, high-speed sewing and packing."
+            }
+          }
+        }
+      }
+    },
+    "cases": {
+      "order": [
+        "hero",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Field deployments and buyer verticals"
+            },
+            "description": {
+              "en": "Our tunnels and tents on real lawns, paired with the four buyer channels we support."
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Cases & Field Deployments"
+            },
+            "description": {
+              "en": "Outdoor field scenes and buyer channels for Huoshan Leisure pet tunnels, tents, cozy beds and small-pet hammocks."
+            }
+          }
+        }
+      }
+    },
+    "quality": {
+      "order": [
+        "hero",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Credentials and a transparent QC process"
+            },
+            "description": {
+              "en": "Our registry details are public, and every checkpoint below can be witnessed by your own inspector."
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Quality & Credentials"
+            },
+            "description": {
+              "en": "Registered Huoshan HS trademark, enterprise registry facts and the in-process QC protocol used at our Ningbo plant."
+            }
+          }
+        }
+      }
+    },
+    "faq": {
+      "order": [
+        "hero",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "26 answers for procurement teams"
+            },
+            "description": {
+              "en": "Grouped by topic: specifications, MOQ and pricing, samples, production and quality."
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Procurement FAQ"
+            },
+            "description": {
+              "en": "Answers on MOQ, samples, lead times, OEM and ODM support and quality inspection for pet tunnels, tents and beds."
+            }
+          }
+        }
+      }
+    },
+    "about": {
+      "order": [
+        "hero",
+        "seo"
+      ],
+      "modules": {
+        "hero": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Making pet play gear in Ningbo since 2006"
+            },
+            "description": {
+              "en": "A specialized manufacturer of pet agility tunnels, foldable cat tunnels, pop-up mesh tents, sponge lounge beds and clip-on small-pet hammocks."
+            }
+          }
+        },
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "About Huoshan Leisure"
+            },
+            "description": {
+              "en": "Ningbo Haishu Huoshan Leisure Products Co., Ltd. has manufactured pet agility tunnels, cat tunnels and tents in Ningbo since 2006."
+            }
+          }
+        }
+      }
+    },
+    "news": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "News"
+            },
+            "description": {
+              "en": "Company and product updates from Ningbo Haishu Huoshan Leisure Products Co., Ltd."
+            }
+          }
+        }
+      }
+    },
+    "contact": {
+      "order": [
+        "seo"
+      ],
+      "modules": {
+        "seo": {
+          "hidden": false,
+          "values": {
+            "title": {
+              "en": "Contact & RFQ"
+            },
+            "description": {
+              "en": "Contact our Ningbo plant directly and send a specification-linked request for quotation."
+            }
+          }
+        }
+      }
+    }
+  }
+}
