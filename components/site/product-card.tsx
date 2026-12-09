@@ -22,14 +22,16 @@ export function ProductCard({ product, categoryName }: { product: Product; categ
         <img
           src={product.img1}
           alt={product.name}
-          loading="lazy"
+          loading="eager"
+          decoding="sync"
           className="absolute inset-0 size-full object-contain p-4 transition-opacity duration-300 group-hover:opacity-0 group-focus-within:opacity-0"
         />
         {revealAlt ? (
           <img
             src={product.img2}
             alt={`${product.name} alternate angle`}
-            loading="lazy"
+            loading="eager"
+            decoding="sync"
             className="absolute inset-0 size-full object-contain p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100"
           />
         ) : null}

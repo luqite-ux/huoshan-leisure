@@ -39,7 +39,8 @@ export function CategoryCardsMotion({
                     <img
                       src={c.coverFieldImage}
                       alt={c.coverAlt}
-                      loading="lazy"
+                      loading="eager"
+                      decoding="sync"
                       className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none"
                     />
                   </div>

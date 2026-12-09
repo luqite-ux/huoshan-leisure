@@ -78,7 +78,7 @@ export default async function ManufacturingPage() {
           {FACTORY_DEPARTMENTS.map((d, i) => (
             <Reveal key={d.title} delay={(i % 2) * 80}>
               <article className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-background">
-                <img src={workshopPhotos[d.photos[0]]} alt={`${d.title} area at Ningbo plant`} loading="lazy" className="aspect-[16/9] w-full object-cover" />
+                <img src={workshopPhotos[d.photos[0]]} alt={`${d.title} area at Ningbo plant`} loading="eager" decoding="sync" className="aspect-[16/9] w-full object-cover" />
                 <div className="flex flex-1 flex-col p-5">
                   <span className="font-mono text-xs font-semibold tabular-nums text-primary">{d.metric}</span>
                   <h3 className="mt-1 font-heading text-lg font-bold text-foreground">{d.title}</h3>
@@ -95,7 +95,7 @@ export default async function ManufacturingPage() {
             <li key={item.src}>
               <Reveal delay={(i % 4) * 60} className="h-full">
                 <figure className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-background">
-                  <img src={workshopPhotos[i] || item.src} alt={item.caption} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                  <img src={workshopPhotos[i] || item.src} alt={item.caption} loading="eager" decoding="sync" className="aspect-[4/3] w-full object-cover" />
                   <figcaption className="flex flex-1 flex-col justify-between border-t border-border p-3.5">
                     <span className="font-heading text-sm font-bold text-foreground">{item.title}</span>
                     <span className="mt-1 text-xs text-muted-foreground">{item.caption}</span>

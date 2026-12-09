@@ -79,11 +79,16 @@ export function SiteHeader({
   const [mega, setMega] = useState(false)
   const [dismissed, setDismissed] = useState(false)
   const [mobile, setMobile] = useState(false)
+  const [hydrated, setHydrated] = useState(false)
   const megaRef = useRef<HTMLDivElement>(null)
   const triggerRef = useRef<HTMLButtonElement>(null)
   const hoverOpenedAtRef = useRef(0)
 
   const links = navItems.length ? navItems : DEFAULT_NAV
+
+  useEffect(() => {
+    setHydrated(true)
+  }, [])
 
   useEffect(() => {
     setMega(false)
@@ -120,7 +125,8 @@ export function SiteHeader({
     setDismissed(true)
   }
 
-  const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href))
+  const isActive = (href: string) =>
+    hydrated && (href === '/' ? pathname === '/' : pathname.startsWith(href))
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur print:hidden">
