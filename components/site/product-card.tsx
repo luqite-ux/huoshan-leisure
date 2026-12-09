@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import Link from 'next/link'
 import { Check, Plus } from 'lucide-react'
 import { categoryTitle, type Product } from '@/lib/data'
@@ -8,10 +9,15 @@ import { btn } from '@/lib/ui'
 
 export function ProductCard({ product, categoryName }: { product: Product; categoryName?: string }) {
   const { has, toggle } = useQuote()
+  const [revealAlt, setRevealAlt] = useState(false)
   const inTray = has(product.slug)
 
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-background transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0">
+    <article
+      onMouseEnter={() => setRevealAlt(true)}
+      onFocus={() => setRevealAlt(true)}
+      className="group flex h-full flex-col overflow-hidden rounded-xl border border-border bg-background transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+    >
       <Link href={`/products/${product.slug}`} className="relative block aspect-square bg-background" aria-label={`${product.name} specifications`}>
         <img
           src={product.img1}
@@ -19,13 +25,14 @@ export function ProductCard({ product, categoryName }: { product: Product; categ
           loading="lazy"
           className="absolute inset-0 size-full object-contain p-4 transition-opacity duration-300 group-hover:opacity-0 group-focus-within:opacity-0"
         />
-        <img
-          src={product.img2}
-          alt=""
-          loading="lazy"
-          aria-hidden
-          className="absolute inset-0 size-full object-contain p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100"
-        />
+        {revealAlt ? (
+          <img
+            src={product.img2}
+            alt={`${product.name} alternate angle`}
+            loading="lazy"
+            className="absolute inset-0 size-full object-contain p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100"
+          />
+        ) : null}
         <span className="absolute left-3 top-3 rounded bg-accent px-2 py-1 font-mono text-xs font-semibold tabular-nums text-foreground shadow-[inset_0_-2px_0_var(--flame)]">
           {product.sku}
         </span>

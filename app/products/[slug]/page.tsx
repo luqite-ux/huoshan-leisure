@@ -27,10 +27,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const p = await getPublicProductBySlug(slug, 'en')
   if (!p) return { title: 'Product not found' }
-  const title = clampSeoText(p.seoTitle || `${p.sku} ${p.name}`, 65)
+  const title = clampSeoText(p.seoTitle || `${p.sku} ${p.name} | Huoshan Leisure`, 65)
   const description = clampSeoText(p.seoDescription || `${p.summary} MOQ ${p.moq}pcs. OEM and ODM supported.`, 155)
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: `/products/${p.slug}` },
   }
