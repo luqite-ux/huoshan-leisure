@@ -67,14 +67,22 @@ export function WhyUsBentoGrid({
                   onMouseEnter={() => setActive(i)}
                   onFocus={() => setActive(i)}
                   className={cn(
-                    'flex min-w-0 flex-col rounded-xl border p-6 text-left transition-[flex-grow,background-color,color,border-color] duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.99] motion-reduce:transition-none',
+                    'flex min-w-0 flex-col rounded-3xl border p-6 text-left transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.99] motion-reduce:transition-none',
                     isActive
-                      ? 'border-primary bg-primary text-primary-foreground lg:flex-[3]'
-                      : 'border-border bg-background text-foreground hover:bg-accent lg:flex-1',
+                      ? 'border-primary bg-primary text-primary-foreground shadow-lg shadow-primary/20 lg:flex-[3]'
+                      : 'border-border bg-background text-foreground hover:border-primary/35 hover:bg-accent/60 lg:flex-1',
                   )}
                 >
-                  <Icon className="size-7 shrink-0" aria-hidden />
-                  <span className="mt-auto pt-6 font-heading text-lg font-bold leading-snug">{panel.title}</span>
+                  <span
+                    className={cn(
+                      'inline-flex size-11 shrink-0 items-center justify-center rounded-2xl transition-colors',
+                      isActive ? 'bg-white/20 text-white' : 'bg-accent text-flame',
+                    )}
+                    aria-hidden
+                  >
+                    <Icon className="size-5" />
+                  </span>
+                  <span className="mt-auto pt-6 font-heading text-lg font-extrabold leading-snug">{panel.title}</span>
                   <span
                     className={cn(
                       'mt-2 text-base leading-relaxed',

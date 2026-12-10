@@ -51,7 +51,7 @@ function SearchBox({ className, onDone }: { className?: string; onDone?: () => v
         value={q}
         onChange={(e) => setQ(e.target.value)}
         placeholder="Search SKUs..."
-        className="h-10 w-full rounded-md border border-border bg-background pl-9 pr-3 text-base text-foreground placeholder:text-muted-foreground focus-visible:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40 xl:text-sm"
+        className="h-10 w-full rounded-full border border-border bg-background pl-9 pr-3.5 text-base text-foreground placeholder:text-muted-foreground focus-visible:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40 xl:text-sm"
       />
     </form>
   )
@@ -157,7 +157,7 @@ export function SiteHeader({
                 )}
               >
                 {item.label}
-                {active && <span className="absolute inset-x-2.5 bottom-1 h-0.5 bg-flame" aria-hidden />}
+                {active && <span className="absolute inset-x-2.5 bottom-1 h-1 rounded-full bg-flame" aria-hidden />}
               </Link>
             )
             if (item.href !== '/products') return <div key={item.href}>{link}</div>
@@ -201,7 +201,7 @@ export function SiteHeader({
                 </button>
                 {mega && (
                   <div id="mega-products" className="absolute left-1/2 top-full z-50 w-[860px] -translate-x-1/3 pt-2">
-                    <div className="grid grid-cols-3 gap-6 rounded-xl border border-border bg-background p-6 shadow-lg">
+                    <div className="grid grid-cols-3 gap-6 rounded-3xl border border-border bg-background p-6 shadow-xl">
                       {categories.map((c) => (
                         <div key={c.id}>
                           <Link
@@ -241,7 +241,7 @@ export function SiteHeader({
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="relative inline-flex h-10 items-center gap-2 rounded-md border border-border bg-background px-3 text-sm font-medium text-foreground transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.96]"
+            className="relative inline-flex h-10 items-center gap-2 rounded-full border border-[#f2e2c2] bg-accent/65 px-3.5 text-sm font-semibold text-foreground transition-all hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.96]"
           >
             <ClipboardList className="size-4" aria-hidden />
             <span className="hidden sm:inline">Quote Tray</span>

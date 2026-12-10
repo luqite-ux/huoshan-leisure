@@ -87,14 +87,14 @@ export function StickyChapterShowcase({
 
         <div className="mt-10 grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
           <div className="lg:sticky lg:top-24">
-            <div className="overflow-hidden rounded-xl border border-border bg-background">
+            <div className="overflow-hidden rounded-3xl border border-border bg-background shadow-sm">
               <img
                 key={photo}
                 src={photo}
                 alt={itemMeta?.caption ?? `${chapter.title} at the Huoshan Leisure plant`}
                 className="aspect-[4/3] w-full object-cover"
               />
-              <div className="flex items-center justify-between gap-3 border-t border-border px-4 py-3">
+              <div className="flex items-center justify-between gap-3 border-t border-border bg-accent/40 px-5 py-3.5">
                 <div>
                   <p className="text-sm font-semibold text-foreground">{itemMeta?.title ?? chapter.title}</p>
                   <p className="text-xs text-muted-foreground">{itemMeta?.caption}</p>
@@ -138,14 +138,14 @@ export function StickyChapterShowcase({
                       setPhotoIdx(0)
                     }}
                     className={cn(
-                      'w-full rounded-xl border p-6 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
-                      isCurrent ? 'border-foreground bg-accent' : 'border-border bg-background hover:bg-accent/50',
+                      'w-full rounded-3xl border p-6 text-left transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                      isCurrent ? 'border-primary/45 bg-accent/80 shadow-xs' : 'border-border bg-background hover:border-primary/30 hover:bg-accent/40',
                     )}
                   >
-                    <span className="block font-mono text-xs font-semibold tabular-nums text-primary">
+                    <span className="inline-flex rounded-full bg-[#eef8ef] px-2.5 py-0.5 font-mono text-xs font-semibold tabular-nums text-primary">
                       STAGE {String(i + 1).padStart(2, '0')}
                     </span>
-                    <span className="mt-1.5 block font-heading text-xl font-bold text-foreground">{c.title}</span>
+                    <span className="mt-2 block font-heading text-xl font-extrabold text-foreground">{c.title}</span>
                     <span className="mt-2 block text-base leading-relaxed text-muted-foreground">{c.text}</span>
                   </button>
                 </li>

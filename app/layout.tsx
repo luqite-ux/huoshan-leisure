@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter, JetBrains_Mono, Plus_Jakarta_Sans } from 'next/font/google'
+import { JetBrains_Mono, Nunito, Plus_Jakarta_Sans } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/react'
 import { AnalyticsEventsListener } from '@/components/site/analytics-listener'
 import { SiteFooter } from '@/components/site/footer'
@@ -13,8 +13,8 @@ import { findSiteModule, readSiteList, readSiteText, readSiteTypography } from '
 import { getSiteContentSafe, isSitePreviewEnabled } from '@/lib/site-content/site-content'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
 const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakarta', display: 'swap' })
+const nunito = Nunito({ subsets: ['latin'], weight: ['600', '700', '800', '900'], variable: '--font-nunito', display: 'swap' })
 const jbm = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jbm', display: 'swap' })
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -118,7 +118,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
       : null
 
   return (
-    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${jakarta.variable} ${jbm.variable} bg-background`}>
+    <html lang="en" suppressHydrationWarning className={`${jakarta.variable} ${nunito.variable} ${jbm.variable} bg-background`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js-anim');" }} />
       </head>

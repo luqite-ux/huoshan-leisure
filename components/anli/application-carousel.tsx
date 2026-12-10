@@ -54,7 +54,7 @@ export function ApplicationCarousel({
                 type="button"
                 aria-label="Scroll scenes left"
                 onClick={() => scroll(-1)}
-                className="inline-flex size-10 items-center justify-center rounded-md border border-border bg-background hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="inline-flex size-10 items-center justify-center rounded-full border border-border bg-background shadow-xs transition-all hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.95]"
               >
                 <ChevronLeft className="size-5" aria-hidden />
               </button>
@@ -62,7 +62,7 @@ export function ApplicationCarousel({
                 type="button"
                 aria-label="Scroll scenes right"
                 onClick={() => scroll(1)}
-                className="inline-flex size-10 items-center justify-center rounded-md border border-border bg-background hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="inline-flex size-10 items-center justify-center rounded-full border border-border bg-background shadow-xs transition-all hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring active:scale-[0.95]"
               >
                 <ChevronRight className="size-5" aria-hidden />
               </button>
@@ -70,11 +70,11 @@ export function ApplicationCarousel({
           </Reveal>
 
           <Reveal delay={120}>
-            <h3 className="font-heading text-lg font-bold text-foreground">Who we build for</h3>
-            <ul className="mt-4 flex flex-col divide-y divide-border rounded-xl border border-border bg-background">
+            <h3 className="font-heading text-lg font-extrabold text-foreground">Who we build for</h3>
+            <ul className="mt-4 flex flex-col divide-y divide-border rounded-3xl border border-[#f2e2c2] bg-accent/45 shadow-xs">
               {buyers.map((b) => (
                 <li key={b.title} className="p-4">
-                  <p className="text-sm font-semibold text-foreground">{b.title}</p>
+                  <p className="text-sm font-bold text-foreground">{b.title}</p>
                   <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{b.text}</p>
                 </li>
               ))}

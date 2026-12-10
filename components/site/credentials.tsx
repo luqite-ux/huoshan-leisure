@@ -11,12 +11,12 @@ export function TrademarkCard({
   description?: string
 }) {
   return (
-    <div className="flex h-full flex-col rounded-xl border border-border bg-background p-6">
-      <p className="font-mono text-xs font-semibold uppercase tracking-widest text-muted-foreground">Registered trademark</p>
-      <div className="mt-4 flex flex-1 items-center justify-center rounded-lg border border-border bg-background p-6">
+    <div className="flex h-full flex-col rounded-3xl border border-border bg-background p-6 shadow-xs">
+      <p className="font-heading text-xs font-extrabold uppercase tracking-wider text-primary">Registered trademark</p>
+      <div className="mt-4 flex flex-1 items-center justify-center rounded-2xl border border-[#f2e2c2] bg-accent/40 p-6">
         <img src={logoUrl} alt="Registered Huoshan HS flame trademark" loading="eager" decoding="sync" className="h-40 w-auto object-contain" />
       </div>
-      <h3 className="mt-5 font-heading text-lg font-bold text-foreground">{title}</h3>
+      <h3 className="mt-5 font-heading text-lg font-extrabold text-foreground">{title}</h3>
       <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{description}</p>
     </div>
   )
@@ -40,10 +40,12 @@ export function RegistryCard({
     ['Address', addressShort],
   ]
   return (
-    <div className="flex h-full flex-col rounded-xl border border-border bg-background p-6">
-      <p className="font-mono text-xs font-semibold uppercase tracking-widest text-muted-foreground">Enterprise registration</p>
-      <FileText className="mt-4 size-8 text-primary" aria-hidden />
-      <h3 className="mt-3 font-heading text-lg font-bold text-foreground">Official Registry Facts</h3>
+    <div className="flex h-full flex-col rounded-3xl border border-border bg-background p-6 shadow-xs">
+      <p className="font-heading text-xs font-extrabold uppercase tracking-wider text-primary">Enterprise registration</p>
+      <span className="mt-4 inline-flex size-11 items-center justify-center rounded-2xl bg-[#eef8ef] text-primary" aria-hidden>
+        <FileText className="size-5" />
+      </span>
+      <h3 className="mt-3 font-heading text-lg font-extrabold text-foreground">Official Registry Facts</h3>
       <dl className="mt-4 flex flex-col divide-y divide-border text-sm">
         {rows.map(([k, v]) => (
           <div key={k} className="flex flex-col gap-0.5 py-3 first:pt-0">
@@ -65,15 +67,17 @@ export const QC_POINTS = [
 
 export function QcCheckpoints() {
   return (
-    <div className="flex h-full flex-col rounded-xl border border-border bg-background p-6">
-      <p className="font-mono text-xs font-semibold uppercase tracking-widest text-muted-foreground">QC protocol</p>
-      <h3 className="mt-3 font-heading text-lg font-bold text-foreground">4 Transparent QC Checkpoints</h3>
+    <div className="flex h-full flex-col rounded-3xl border border-border bg-background p-6 shadow-xs">
+      <p className="font-heading text-xs font-extrabold uppercase tracking-wider text-primary">QC protocol</p>
+      <h3 className="mt-3 font-heading text-lg font-extrabold text-foreground">4 Transparent QC Checkpoints</h3>
       <ul className="mt-4 flex flex-col gap-4">
         {QC_POINTS.map(({ icon: Icon, title, text }) => (
           <li key={title} className="flex gap-3">
-            <Icon className="mt-0.5 size-5 shrink-0 text-primary" aria-hidden />
+            <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-xl bg-[#eef8ef] text-primary" aria-hidden>
+              <Icon className="size-4" />
+            </span>
             <div>
-              <p className="text-sm font-semibold text-foreground">{title}</p>
+              <p className="text-sm font-bold text-foreground">{title}</p>
               <p className="text-sm leading-relaxed text-muted-foreground">{text}</p>
             </div>
           </li>

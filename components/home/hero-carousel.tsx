@@ -57,9 +57,9 @@ const DEFAULT_SLIDES: HeroSlide[] = [
 ]
 
 const MOBILE_TONE_BG: Record<HeroSlide['tone'], string> = {
-  forest: 'max-lg:bg-[#0F2418]',
-  cream: 'max-lg:bg-[#F6ECD1]',
-  navy: 'max-lg:bg-[#0B1E36]',
+  forest: 'max-lg:bg-[#173823]',
+  cream: 'max-lg:bg-[#FFF6DE]',
+  navy: 'max-lg:bg-[#122845]',
 }
 
 export interface HeroCarouselProps {
@@ -131,8 +131,10 @@ export function HeroCarousel({
                   {s.eyebrow ? (
                     <p
                       className={cn(
-                        'hq-typography mb-2 font-mono text-xs font-semibold uppercase tracking-[0.16em]',
-                        light ? 'text-[#1E5B3A]' : 'text-[#86EFAC]',
+                        'hq-typography mb-3 inline-flex items-center rounded-full px-3.5 py-1 font-heading text-xs font-extrabold uppercase tracking-[0.14em]',
+                        light
+                          ? 'border border-primary/20 bg-white/90 text-[#1E5B3A]'
+                          : 'border border-white/25 bg-white/15 text-[#FEF08A] backdrop-blur-xs',
                       )}
                       style={i === 0 ? eyebrowStyle : undefined}
                     >
@@ -141,8 +143,8 @@ export function HeroCarousel({
                   ) : null}
                   <Heading
                     className={cn(
-                      'hq-typography text-3xl font-extrabold leading-[1.12] tracking-tight sm:text-4xl lg:text-5xl',
-                      light ? 'text-[#14231C]' : 'text-[#FFFFFF]',
+                      'hq-typography text-3xl font-black leading-[1.12] tracking-tight sm:text-4xl lg:text-5xl',
+                      light ? 'text-[#1E2D24]' : 'text-[#FFFFFF]',
                     )}
                     style={i === 0 ? titleStyle : undefined}
                   >
@@ -151,7 +153,7 @@ export function HeroCarousel({
                   <p
                     className={cn(
                       'hq-typography mt-3.5 text-base leading-relaxed sm:text-lg',
-                      light ? 'text-[#14231C]' : 'text-[#FFFFFF]/95',
+                      light ? 'text-[#283B30]' : 'text-[#FFFFFF]/95',
                     )}
                     style={i === 0 ? bodyStyle : undefined}
                   >
@@ -166,7 +168,7 @@ export function HeroCarousel({
                       tabIndex={active ? 0 : -1}
                       className={cn(
                         light
-                          ? 'inline-flex h-11 items-center justify-center gap-2 rounded-md border border-[#14231C]/40 bg-[#FFFFFF] px-5 text-sm font-semibold text-[#14231C] transition-colors hover:border-[#14231C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
+                          ? 'inline-flex h-11 items-center justify-center gap-2 rounded-full border border-[#1E2D24]/30 bg-[#FFFFFF] px-6 text-sm font-bold text-[#1E2D24] shadow-xs transition-all hover:-translate-y-0.5 hover:border-primary hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring'
                           : btn.outlineLight,
                         'active:scale-[0.96]',
                       )}
