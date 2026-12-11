@@ -32,8 +32,8 @@ export function SiteFooter({
   const year = new Date().getFullYear()
   return (
     <footer className="mt-6 rounded-t-[2rem] bg-[#1f5630] text-[#fffdf8] print:hidden">
-      <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-14 md:grid-cols-12 md:px-6">
-        <div className="md:col-span-5">
+      <div className="mx-auto grid w-full max-w-7xl gap-9 px-4 py-14 md:grid-cols-2 md:gap-10 md:px-6 lg:grid-cols-[1.35fr_0.85fr_1fr_1.2fr] lg:gap-10">
+        <div>
           <Link href="/" className="inline-flex items-center gap-2.5">
             <img src={logoUrl} alt={`${brandName} logo mark`} loading="eager" decoding="sync" className="h-10 w-auto object-contain" />
             <span className="font-heading text-xl font-black tracking-tight text-white">{brandName}</span>
@@ -44,9 +44,9 @@ export function SiteFooter({
           </p>
         </div>
 
-        <nav aria-label="Footer" className="md:col-span-3">
+        <nav aria-label="Explore">
           <h2 className="font-heading text-xs font-extrabold uppercase tracking-widest text-[#fde68a]">Explore</h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+          <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 text-sm">
             {LINKS.map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="text-[#f4fbf4] transition-colors hover:text-[#fde68a] hover:underline">
@@ -55,7 +55,11 @@ export function SiteFooter({
               </li>
             ))}
           </ul>
-          <ul className="mt-5 flex flex-col gap-2 text-sm">
+        </nav>
+
+        <nav aria-label="Products">
+          <h2 className="font-heading text-xs font-extrabold uppercase tracking-widest text-[#fde68a]">Products</h2>
+          <ul className="mt-4 flex flex-col gap-2.5 text-sm">
             {categories.map((c) => (
               <li key={c.id}>
                 <Link href={`/products?category=${c.id}`} className="text-[#f4fbf4] transition-colors hover:text-[#fde68a] hover:underline">
@@ -66,9 +70,9 @@ export function SiteFooter({
           </ul>
         </nav>
 
-        <div className="md:col-span-4">
+        <div>
           <h2 className="font-heading text-xs font-extrabold uppercase tracking-widest text-[#fde68a]">Factory contact</h2>
-          <address className="mt-4 flex flex-col gap-2 text-sm not-italic leading-relaxed text-[#f4fbf4]">
+          <address className="mt-4 flex flex-col gap-2.5 text-sm not-italic leading-relaxed text-[#f4fbf4]">
             <span>{address}</span>
             <a href={`mailto:${email}`} className="font-mono tabular-nums hover:text-[#fde68a] hover:underline">
               {email}
